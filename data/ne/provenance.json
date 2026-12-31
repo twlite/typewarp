@@ -1,0 +1,3507 @@
+{
+  "archive_sha256": "8bdcc5957d701ea36b63c00c713b43bc30902774b70736737d480e77929de92c",
+  "dictionary_ids": {
+    "aanchan": [
+      "nep1528847"
+    ],
+    "aangane": [
+      "nep2237416"
+    ],
+    "aanganwadi": [
+      "nep2226775"
+    ],
+    "aashima": [
+      "nep1998648"
+    ],
+    "abdulfattah": [
+      "nep598978"
+    ],
+    "abercrombie": [
+      "nep940362"
+    ],
+    "abercromby": [
+      "nep946165"
+    ],
+    "abilas": [
+      "nep256858"
+    ],
+    "abjection": [
+      "nep788932"
+    ],
+    "absessed": [
+      "nep1435917"
+    ],
+    "absidian": [
+      "nep2000482"
+    ],
+    "absteinence": [
+      "nep29613"
+    ],
+    "abstetric": [
+      "nep1276944"
+    ],
+    "abstinence": [
+      "nep1242913"
+    ],
+    "abstructed": [
+      "nep828449"
+    ],
+    "abstructive": [
+      "nep1798377"
+    ],
+    "abulla": [
+      "nep967881"
+    ],
+    "accellency": [
+      "nep497233"
+    ],
+    "accellently": [
+      "nep1495723"
+    ],
+    "accemberg": [
+      "nep622486"
+    ],
+    "accempted": [
+      "nep1013835"
+    ],
+    "accential": [
+      "nep924699"
+    ],
+    "acceptability": [
+      "nep2065332"
+    ],
+    "acceptibility": [
+      "nep1781409"
+    ],
+    "accessorise": [
+      "nep228915"
+    ],
+    "accessorize": [
+      "nep329324"
+    ],
+    "accidising": [
+      "nep2124347"
+    ],
+    "acclimatise": [
+      "nep1790193"
+    ],
+    "accommodated": [
+      "nep1084907"
+    ],
+    "accommodation": [
+      "nep601375"
+    ],
+    "accomodate": [
+      "nep2273438"
+    ],
+    "accomodated": [
+      "nep833546"
+    ],
+    "accomodation": [
+      "nep539287"
+    ],
+    "accupation": [
+      "nep2333380"
+    ],
+    "accupational": [
+      "nep2012973"
+    ],
+    "acertiveness": [
+      "nep1862602"
+    ],
+    "acetyldehyde": [
+      "nep1825812"
+    ],
+    "achuthananda": [
+      "nep1806127"
+    ],
+    "achyutananda": [
+      "nep532695"
+    ],
+    "ackerson": [
+      "nep1795128"
+    ],
+    "actavian": [
+      "nep1796553"
+    ],
+    "actopic": [
+      "nep1326302"
+    ],
+    "actress": [
+      "nep167245"
+    ],
+    "actualisation": [
+      "nep25641"
+    ],
+    "actualization": [
+      "nep1285030"
+    ],
+    "adderson": [
+      "nep767214"
+    ],
+    "additives": [
+      "nep1842499"
+    ],
+    "addressing": [
+      "nep1021254"
+    ],
+    "adelman": [
+      "nep109810"
+    ],
+    "adelson": [
+      "nep624186"
+    ],
+    "adiobook": [
+      "nep2038101"
+    ],
+    "adiobooks": [
+      "nep2204918"
+    ],
+    "adiography": [
+      "nep452183"
+    ],
+    "adiologist": [
+      "nep2088747"
+    ],
+    "adipose": [
+      "nep890875"
+    ],
+    "aditives": [
+      "nep495151"
+    ],
+    "aditorium": [
+      "nep644652"
+    ],
+    "adityanth": [
+      "nep620506"
+    ],
+    "aditynath": [
+      "nep1491200"
+    ],
+    "admonds": [
+      "nep984583"
+    ],
+    "adressing": [
+      "nep1860702"
+    ],
+    "adventurers": [
+      "nep857874"
+    ],
+    "adwardian": [
+      "nep599717"
+    ],
+    "adwards": [
+      "nep1575819"
+    ],
+    "aerobridge": [
+      "nep350109"
+    ],
+    "aerogance": [
+      "nep2139072"
+    ],
+    "affaires": [
+      "nep1622928"
+    ],
+    "affence": [
+      "nep1132173"
+    ],
+    "affencive": [
+      "nep960593"
+    ],
+    "affended": [
+      "nep1458166"
+    ],
+    "affender": [
+      "nep1435969"
+    ],
+    "affenders": [
+      "nep169198"
+    ],
+    "affending": [
+      "nep1275722"
+    ],
+    "affetto": [
+      "nep26100"
+    ],
+    "afforisms": [
+      "nep1520807"
+    ],
+    "affortless": [
+      "nep2355985"
+    ],
+    "afghanistans": [
+      "nep2225323"
+    ],
+    "afghanistanus": [
+      "nep1831554"
+    ],
+    "aftershock": [
+      "nep407304"
+    ],
+    "agetation": [
+      "nep361485"
+    ],
+    "aggresive": [
+      "nep1557864"
+    ],
+    "aggressive": [
+      "nep1613345"
+    ],
+    "agitation": [
+      "nep1749971"
+    ],
+    "agmarknet": [
+      "nep1160402"
+    ],
+    "agmentation": [
+      "nep462047"
+    ],
+    "agrawalas": [
+      "nep1327982"
+    ],
+    "agrawals": [
+      "nep2206837"
+    ],
+    "agressive": [
+      "nep1362979"
+    ],
+    "aijenstein": [
+      "nep2027350"
+    ],
+    "aircell": [
+      "nep1697983"
+    ],
+    "airflo": [
+      "nep2386935"
+    ],
+    "airflow": [
+      "nep358670"
+    ],
+    "airplance": [
+      "nep1564509"
+    ],
+    "airplanes": [
+      "nep1801766"
+    ],
+    "akansh": [
+      "nep819098"
+    ],
+    "akansha": [
+      "nep1662690"
+    ],
+    "akarsh": [
+      "nep905042"
+    ],
+    "akerson": [
+      "nep1364575"
+    ],
+    "akshayakumar": [
+      "nep1598832"
+    ],
+    "akshaykumar": [
+      "nep1800278"
+    ],
+    "alardice": [
+      "nep712365"
+    ],
+    "albuquerq": [
+      "nep101851"
+    ],
+    "alcalinity": [
+      "nep606980"
+    ],
+    "alegorical": [
+      "nep20223"
+    ],
+    "aleksandr": [
+      "nep2017520"
+    ],
+    "aleppey": [
+      "nep66811"
+    ],
+    "alharthi": [
+      "nep1385290"
+    ],
+    "alharthy": [
+      "nep1513153"
+    ],
+    "alibag": [
+      "nep1539875"
+    ],
+    "alibagh": [
+      "nep105434"
+    ],
+    "alkalin": [
+      "nep1293894"
+    ],
+    "alkalinity": [
+      "nep25534"
+    ],
+    "allegorical": [
+      "nep2154061"
+    ],
+    "alleppey": [
+      "nep888276"
+    ],
+    "allergan": [
+      "nep1962991"
+    ],
+    "allergens": [
+      "nep1118272"
+    ],
+    "allergica": [
+      "nep1948958"
+    ],
+    "allergieca": [
+      "nep896828"
+    ],
+    "allocate": [
+      "nep35441"
+    ],
+    "allogenic": [
+      "nep658701"
+    ],
+    "allongated": [
+      "nep1328266"
+    ],
+    "allopecia": [
+      "nep774940"
+    ],
+    "almendorf": [
+      "nep465853"
+    ],
+    "almodovar": [
+      "nep2325515"
+    ],
+    "almodower": [
+      "nep618579"
+    ],
+    "alocate": [
+      "nep2250322"
+    ],
+    "alogenic": [
+      "nep1753858"
+    ],
+    "alopathic": [
+      "nep1084920"
+    ],
+    "alopecia": [
+      "nep1623455"
+    ],
+    "alphine": [
+      "nep1603795"
+    ],
+    "alternating": [
+      "nep1616329"
+    ],
+    "alternatively": [
+      "nep853695"
+    ],
+    "alternatives": [
+      "nep1180865"
+    ],
+    "altimately": [
+      "nep967424"
+    ],
+    "amarpreet": [
+      "nep1697873"
+    ],
+    "amarprit": [
+      "nep274551"
+    ],
+    "amberto": [
+      "nep166042"
+    ],
+    "ambilical": [
+      "nep1987000"
+    ],
+    "ambriologist": [
+      "nep1949257"
+    ],
+    "ambroidary": [
+      "nep780943"
+    ],
+    "ambroider": [
+      "nep22842"
+    ],
+    "ambroidered": [
+      "nep1656892"
+    ],
+    "americanised": [
+      "nep701267"
+    ],
+    "americanized": [
+      "nep1596563"
+    ],
+    "amerson": [
+      "nep1394747"
+    ],
+    "amicable": [
+      "nep1874026"
+    ],
+    "amleshwar": [
+      "nep1730520"
+    ],
+    "ammounts": [
+      "nep949076"
+    ],
+    "amonite": [
+      "nep2274385"
+    ],
+    "amortisation": [
+      "nep175003"
+    ],
+    "amortization": [
+      "nep509246"
+    ],
+    "amphysema": [
+      "nep1475659"
+    ],
+    "ampress": [
+      "nep611013"
+    ],
+    "amylopectin": [
+      "nep375571"
+    ],
+    "anabled": [
+      "nep320733"
+    ],
+    "anaesthesiologists": [
+      "nep348467"
+    ],
+    "anaesthetic": [
+      "nep478395"
+    ],
+    "anaesthetics": [
+      "nep2180159"
+    ],
+    "anaesthetist": [
+      "nep562476"
+    ],
+    "anaesthetists": [
+      "nep37275"
+    ],
+    "analogue": [
+      "nep225342"
+    ],
+    "anandanagar": [
+      "nep552597"
+    ],
+    "anandnagar": [
+      "nep1455505"
+    ],
+    "anantakrishna": [
+      "nep728795"
+    ],
+    "ananthakrishna": [
+      "nep1693277"
+    ],
+    "ancestor": [
+      "nep2128530"
+    ],
+    "ancestors": [
+      "nep328732"
+    ],
+    "ancestral": [
+      "nep1275339"
+    ],
+    "anchalee": [
+      "nep1981698"
+    ],
+    "anchali": [
+      "nep68911"
+    ],
+    "anderle": [
+      "nep1705477"
+    ],
+    "andocrine": [
+      "nep2084466"
+    ],
+    "andorser": [
+      "nep2287898"
+    ],
+    "andress": [
+      "nep919217"
+    ],
+    "androgence": [
+      "nep2096163"
+    ],
+    "androgens": [
+      "nep1174590"
+    ],
+    "anecdotal": [
+      "nep1713533"
+    ],
+    "anesthesiologists": [
+      "nep1915297"
+    ],
+    "anesthetic": [
+      "nep985085"
+    ],
+    "anesthetics": [
+      "nep2393149"
+    ],
+    "anesthetist": [
+      "nep1832993"
+    ],
+    "anesthetists": [
+      "nep1833980"
+    ],
+    "anfield": [
+      "nep2000753"
+    ],
+    "angane": [
+      "nep1550488"
+    ],
+    "anglers": [
+      "nep1109211"
+    ],
+    "angling": [
+      "nep534140"
+    ],
+    "annecdotal": [
+      "nep364337"
+    ],
+    "annette": [
+      "nep234161"
+    ],
+    "announced": [
+      "nep1207288"
+    ],
+    "anomali": [
+      "nep1011431"
+    ],
+    "anounced": [
+      "nep1328977"
+    ],
+    "anrique": [
+      "nep1327077"
+    ],
+    "antagonise": [
+      "nep2316367"
+    ],
+    "antagonize": [
+      "nep1456952"
+    ],
+    "anteric": [
+      "nep986697"
+    ],
+    "anthropocene": [
+      "nep593529"
+    ],
+    "antideprecent": [
+      "nep255078"
+    ],
+    "antiqueted": [
+      "nep2379974"
+    ],
+    "antitled": [
+      "nep1826100"
+    ],
+    "antological": [
+      "nep1695690"
+    ],
+    "antomological": [
+      "nep350761"
+    ],
+    "antomologist": [
+      "nep58354"
+    ],
+    "antomology": [
+      "nep2212138"
+    ],
+    "antonet": [
+      "nep544590"
+    ],
+    "antonette": [
+      "nep387801"
+    ],
+    "antrain": [
+      "nep1875271"
+    ],
+    "antrance": [
+      "nep255570"
+    ],
+    "anusuia": [
+      "nep2173202"
+    ],
+    "anusuiya": [
+      "nep2199957"
+    ],
+    "aparant": [
+      "nep2140366"
+    ],
+    "aparanta": [
+      "nep411492"
+    ],
+    "aphorisms": [
+      "nep1693899"
+    ],
+    "aphrodite": [
+      "nep2038534"
+    ],
+    "aphrodyte": [
+      "nep1259065"
+    ],
+    "aphthalmologist": [
+      "nep1177042"
+    ],
+    "aphthalmologists": [
+      "nep1324823"
+    ],
+    "apiculture": [
+      "nep1416427"
+    ],
+    "apirat": [
+      "nep1961404"
+    ],
+    "apirata": [
+      "nep2211878"
+    ],
+    "aponent": [
+      "nep478152"
+    ],
+    "appeasement": [
+      "nep2344607"
+    ],
+    "appeasment": [
+      "nep734001"
+    ],
+    "appellation": [
+      "nep1695308"
+    ],
+    "appendicytis": [
+      "nep1395091"
+    ],
+    "appoetment": [
+      "nep837692"
+    ],
+    "appression": [
+      "nep1671274"
+    ],
+    "approaching": [
+      "nep1857971"
+    ],
+    "approching": [
+      "nep1525910"
+    ],
+    "appropriate": [
+      "nep12404"
+    ],
+    "approval": [
+      "nep273190"
+    ],
+    "approximate": [
+      "nep1385192"
+    ],
+    "apreciate": [
+      "nep1871512"
+    ],
+    "apreciative": [
+      "nep193995"
+    ],
+    "apropriate": [
+      "nep206848"
+    ],
+    "aproximate": [
+      "nep2257511"
+    ],
+    "apticals": [
+      "nep147257"
+    ],
+    "aptician": [
+      "nep1418454"
+    ],
+    "aptimistic": [
+      "nep1172245"
+    ],
+    "aptimize": [
+      "nep2269424"
+    ],
+    "aptimizer": [
+      "nep1290930"
+    ],
+    "aptimizes": [
+      "nep465413"
+    ],
+    "aptometrist": [
+      "nep725977"
+    ],
+    "aquarius": [
+      "nep2269456"
+    ],
+    "arabela": [
+      "nep2157375"
+    ],
+    "araboretum": [
+      "nep1347928"
+    ],
+    "arbiterage": [
+      "nep1079059"
+    ],
+    "arbiters": [
+      "nep713101"
+    ],
+    "arboretum": [
+      "nep978035"
+    ],
+    "archeologist": [
+      "nep2232553"
+    ],
+    "archibled": [
+      "nep693161"
+    ],
+    "archipelago": [
+      "nep1822693"
+    ],
+    "aresting": [
+      "nep824145"
+    ],
+    "arganophosphates": [
+      "nep1460923"
+    ],
+    "aricent": [
+      "nep1260539"
+    ],
+    "ariksen": [
+      "nep457358"
+    ],
+    "aristophance": [
+      "nep496962"
+    ],
+    "aristophanes": [
+      "nep732317"
+    ],
+    "arkipelago": [
+      "nep1617347"
+    ],
+    "armlet": [
+      "nep2175567"
+    ],
+    "armlett": [
+      "nep2182900"
+    ],
+    "arnithology": [
+      "nep2163263"
+    ],
+    "arrester": [
+      "nep161823"
+    ],
+    "arrestor": [
+      "nep1361410"
+    ],
+    "arrhythmia": [
+      "nep1085978"
+    ],
+    "arricent": [
+      "nep1026189"
+    ],
+    "arrogance": [
+      "nep1882052"
+    ],
+    "arthabound": [
+      "nep2347908"
+    ],
+    "arthbound": [
+      "nep245446"
+    ],
+    "arthlings": [
+      "nep198278"
+    ],
+    "arthodontic": [
+      "nep1120788"
+    ],
+    "arthography": [
+      "nep2004801"
+    ],
+    "arthorexia": [
+      "nep1361546"
+    ],
+    "artifice": [
+      "nep2185476"
+    ],
+    "artifices": [
+      "nep972634"
+    ],
+    "arunoday": [
+      "nep387462"
+    ],
+    "aryabhata": [
+      "nep1631495"
+    ],
+    "aryabhatta": [
+      "nep1133362"
+    ],
+    "arythropoitin": [
+      "nep1066044"
+    ],
+    "ashfaque": [
+      "nep1160223"
+    ],
+    "ashima": [
+      "nep1669340"
+    ],
+    "ashkenaji": [
+      "nep1094387"
+    ],
+    "ashkenazi": [
+      "nep1433219"
+    ],
+    "ashtralasian": [
+      "nep1260995"
+    ],
+    "asparagus": [
+      "nep999757"
+    ],
+    "aspinosa": [
+      "nep1241913"
+    ],
+    "aspired": [
+      "nep822469"
+    ],
+    "assacinated": [
+      "nep1159260"
+    ],
+    "assacination": [
+      "nep1427437"
+    ],
+    "assassinated": [
+      "nep2119556"
+    ],
+    "assassination": [
+      "nep1907798"
+    ],
+    "assemblage": [
+      "nep1918151"
+    ],
+    "assemblez": [
+      "nep2274271"
+    ],
+    "assertiveness": [
+      "nep2211735"
+    ],
+    "assignation": [
+      "nep1959086"
+    ],
+    "assination": [
+      "nep1150752"
+    ],
+    "astablisment": [
+      "nep395479"
+    ],
+    "astella": [
+      "nep854350"
+    ],
+    "asterics": [
+      "nep112918"
+    ],
+    "asterix": [
+      "nep2057049"
+    ],
+    "asthematic": [
+      "nep828515"
+    ],
+    "asthmatic": [
+      "nep1243516"
+    ],
+    "astimate": [
+      "nep1872301"
+    ],
+    "astonian": [
+      "nep1082781"
+    ],
+    "astralasia": [
+      "nep2291582"
+    ],
+    "astronotical": [
+      "nep1667498"
+    ],
+    "athentic": [
+      "nep2142881"
+    ],
+    "athenticate": [
+      "nep356334"
+    ],
+    "athernet": [
+      "nep1997765"
+    ],
+    "athiopian": [
+      "nep664567"
+    ],
+    "athnocentrism": [
+      "nep2326704"
+    ],
+    "athnographic": [
+      "nep960028"
+    ],
+    "athnology": [
+      "nep656278"
+    ],
+    "atistic": [
+      "nep631727"
+    ],
+    "atlanto": [
+      "nep2152839"
+    ],
+    "atmanand": [
+      "nep2187100"
+    ],
+    "atmananda": [
+      "nep413352"
+    ],
+    "atomaker": [
+      "nep27179"
+    ],
+    "atonomic": [
+      "nep475188"
+    ],
+    "atrocities": [
+      "nep279995"
+    ],
+    "attendances": [
+      "nep1137875"
+    ],
+    "attrocities": [
+      "nep131739"
+    ],
+    "audiobook": [
+      "nep2179263"
+    ],
+    "audiobooks": [
+      "nep1477898"
+    ],
+    "audiography": [
+      "nep575518"
+    ],
+    "audiologist": [
+      "nep77540"
+    ],
+    "augmentation": [
+      "nep1743979"
+    ],
+    "australasia": [
+      "nep1475057"
+    ],
+    "bisheshwor": [
+      "nep721019"
+    ],
+    "bisheswar": [
+      "nep2345710"
+    ],
+    "brunet": [
+      "nep1615961"
+    ],
+    "brunett": [
+      "nep1238989"
+    ],
+    "brunette": [
+      "nep1144765"
+    ],
+    "canibalization": [
+      "nep1562305"
+    ],
+    "cannibalisation": [
+      "nep2343449"
+    ],
+    "cannibalization": [
+      "nep1544361"
+    ],
+    "carburated": [
+      "nep1512442"
+    ],
+    "carbureted": [
+      "nep1702551"
+    ],
+    "carburetted": [
+      "nep366420"
+    ],
+    "chandrashekar": [
+      "nep1199688"
+    ],
+    "chinmayanad": [
+      "nep656887"
+    ],
+    "chinmayanand": [
+      "nep2083573"
+    ],
+    "chinmayananda": [
+      "nep1912436"
+    ],
+    "chitrakoot": [
+      "nep1229276"
+    ],
+    "chitrakut": [
+      "nep884407"
+    ],
+    "chitrakuta": [
+      "nep1742123"
+    ],
+    "cippers": [
+      "nep1424371"
+    ],
+    "civilization": [
+      "nep982404"
+    ],
+    "compertment": [
+      "nep1234660"
+    ],
+    "comportment": [
+      "nep2232628"
+    ],
+    "contend": [
+      "nep1627680"
+    ],
+    "contended": [
+      "nep1905016"
+    ],
+    "contened": [
+      "nep1369468"
+    ],
+    "corespondence": [
+      "nep421985"
+    ],
+    "cornet": [
+      "nep1377607"
+    ],
+    "cornette": [
+      "nep2061958"
+    ],
+    "councillors": [
+      "nep467812"
+    ],
+    "councilors": [
+      "nep1554666"
+    ],
+    "counsellors": [
+      "nep887599"
+    ],
+    "criminalisation": [
+      "nep631795"
+    ],
+    "criminalization": [
+      "nep469051"
+    ],
+    "criminlisation": [
+      "nep1095711"
+    ],
+    "criticise": [
+      "nep1356884"
+    ],
+    "criticises": [
+      "nep1396283"
+    ],
+    "criticize": [
+      "nep737736"
+    ],
+    "crystalisation": [
+      "nep2337589"
+    ],
+    "crystalise": [
+      "nep1740363"
+    ],
+    "crystalised": [
+      "nep1902749"
+    ],
+    "crystalize": [
+      "nep1281190"
+    ],
+    "crystalized": [
+      "nep534570"
+    ],
+    "crystallisation": [
+      "nep642000"
+    ],
+    "crystallise": [
+      "nep436917"
+    ],
+    "crystallised": [
+      "nep1926178"
+    ],
+    "crystallization": [
+      "nep1579355"
+    ],
+    "crystallize": [
+      "nep1296203"
+    ],
+    "crystallized": [
+      "nep160259"
+    ],
+    "decreminalise": [
+      "nep1193279"
+    ],
+    "decriminalise": [
+      "nep2386200"
+    ],
+    "decriminalize": [
+      "nep846965"
+    ],
+    "deference": [
+      "nep1563033"
+    ],
+    "deferent": [
+      "nep657945"
+    ],
+    "demilitarisation": [
+      "nep859461"
+    ],
+    "demilitarised": [
+      "nep1139519"
+    ],
+    "demilitarization": [
+      "nep210104"
+    ],
+    "demilitarized": [
+      "nep1388310"
+    ],
+    "demiliterisation": [
+      "nep1475384"
+    ],
+    "demiliterized": [
+      "nep1874599"
+    ],
+    "demonetized": [
+      "nep922189"
+    ],
+    "demonitisation": [
+      "nep775107"
+    ],
+    "demonitise": [
+      "nep389746"
+    ],
+    "demonitised": [
+      "nep137720"
+    ],
+    "demonitization": [
+      "nep1859758"
+    ],
+    "dhanalakshmi": [
+      "nep1563121"
+    ],
+    "dhanlakshmi": [
+      "nep1788477"
+    ],
+    "dhanlaxmi": [
+      "nep1524319"
+    ],
+    "diferent": [
+      "nep1732947"
+    ],
+    "difference": [
+      "nep1468741"
+    ],
+    "different": [
+      "nep2281752"
+    ],
+    "emobile": [
+      "nep935892"
+    ],
+    "erganisations": [
+      "nep1628692"
+    ],
+    "familiarisation": [
+      "nep264381"
+    ],
+    "familiarise": [
+      "nep550809"
+    ],
+    "familiarization": [
+      "nep382720"
+    ],
+    "familiarize": [
+      "nep1870747"
+    ],
+    "femiliarise": [
+      "nep1749547"
+    ],
+    "femiliarization": [
+      "nep259233"
+    ],
+    "fulfillment": [
+      "nep1351581"
+    ],
+    "fullfilment": [
+      "nep388157"
+    ],
+    "germain": [
+      "nep688788"
+    ],
+    "glamorized": [
+      "nep1157501"
+    ],
+    "harshvardhan": [
+      "nep1272181"
+    ],
+    "harshwardhan": [
+      "nep1978059"
+    ],
+    "haspitalisation": [
+      "nep900818"
+    ],
+    "hermonisation": [
+      "nep1747685"
+    ],
+    "imobile": [
+      "nep103551"
+    ],
+    "incyclopedic": [
+      "nep1560940"
+    ],
+    "intende": [
+      "nep2005765"
+    ],
+    "jorastrian": [
+      "nep2374021"
+    ],
+    "julienne": [
+      "nep314138"
+    ],
+    "jyotirmoy": [
+      "nep714194"
+    ],
+    "laitening": [
+      "nep265743"
+    ],
+    "lewandowsky": [
+      "nep1852178"
+    ],
+    "lightening": [
+      "nep456195"
+    ],
+    "macintosh": [
+      "nep192880"
+    ],
+    "mackintosh": [
+      "nep865814"
+    ],
+    "mallet": [
+      "nep877256"
+    ],
+    "mallette": [
+      "nep583061"
+    ],
+    "mcintosh": [
+      "nep1391708"
+    ],
+    "medalista": [
+      "nep10568"
+    ],
+    "medallist": [
+      "nep2055018"
+    ],
+    "memorielize": [
+      "nep447884"
+    ],
+    "monopolisation": [
+      "nep1885327"
+    ],
+    "monopolization": [
+      "nep1587694"
+    ],
+    "monopolyzation": [
+      "nep948110"
+    ],
+    "mookerjee": [
+      "nep707371"
+    ],
+    "mritunjay": [
+      "nep2065054"
+    ],
+    "mrityunjay": [
+      "nep1354629"
+    ],
+    "mrityunjaya": [
+      "nep1573214"
+    ],
+    "mukerjea": [
+      "nep512398"
+    ],
+    "mukerjee": [
+      "nep544033"
+    ],
+    "mukerji": [
+      "nep687052"
+    ],
+    "mukteshwor": [
+      "nep653774"
+    ],
+    "mukteswar": [
+      "nep1136715"
+    ],
+    "neutralised": [
+      "nep1111875"
+    ],
+    "neutralized": [
+      "nep1444860"
+    ],
+    "nutralized": [
+      "nep2036151"
+    ],
+    "offence": [
+      "nep2176254"
+    ],
+    "opthalmology": [
+      "nep1463679"
+    ],
+    "orbanisation": [
+      "nep298255"
+    ],
+    "organisations": [
+      "nep1661385"
+    ],
+    "organizations": [
+      "nep1666103"
+    ],
+    "padmashri": [
+      "nep526262"
+    ],
+    "padmasree": [
+      "nep1941558"
+    ],
+    "personally": [
+      "nep1735804"
+    ],
+    "personly": [
+      "nep363690"
+    ],
+    "rajanikanth": [
+      "nep224555"
+    ],
+    "rajasekhara": [
+      "nep1365116"
+    ],
+    "rajashekar": [
+      "nep620952"
+    ],
+    "rajashekhar": [
+      "nep1605410"
+    ],
+    "rajinikant": [
+      "nep809844"
+    ],
+    "rajnikanth": [
+      "nep1980861"
+    ],
+    "shippers": [
+      "nep2122095"
+    ],
+    "shivananda": [
+      "nep1509723"
+    ],
+    "shriprakash": [
+      "nep1753417"
+    ],
+    "sippers": [
+      "nep726890"
+    ],
+    "sivananda": [
+      "nep754372"
+    ],
+    "sivilisation": [
+      "nep1379706"
+    ],
+    "sreeprakash": [
+      "nep1415182"
+    ],
+    "sriprakash": [
+      "nep912167"
+    ],
+    "subconcious": [
+      "nep578908"
+    ],
+    "subconscious": [
+      "nep557602"
+    ],
+    "subconsius": [
+      "nep1743592"
+    ],
+    "subrahmanian": [
+      "nep42272"
+    ],
+    "succesful": [
+      "nep303595"
+    ],
+    "successfull": [
+      "nep441352"
+    ],
+    "sushasan": [
+      "nep2050077"
+    ],
+    "sushasana": [
+      "nep596870"
+    ],
+    "terrorhise": [
+      "nep626630"
+    ],
+    "terrorise": [
+      "nep1615440"
+    ],
+    "terrorize": [
+      "nep2368869"
+    ],
+    "transfered": [
+      "nep160277"
+    ],
+    "transferred": [
+      "nep1169587"
+    ],
+    "transford": [
+      "nep2031437"
+    ],
+    "urbanisation": [
+      "nep1512947"
+    ],
+    "urbanization": [
+      "nep1923925"
+    ],
+    "veeraswami": [
+      "nep2279356"
+    ],
+    "veeraswamy": [
+      "nep1238875"
+    ],
+    "venkateswara": [
+      "nep25749"
+    ],
+    "vijayakant": [
+      "nep1791522"
+    ],
+    "vijayakanta": [
+      "nep365996"
+    ],
+    "vijayakanth": [
+      "nep1926039"
+    ],
+    "vijayavargiya": [
+      "nep1839160"
+    ],
+    "vijaykant": [
+      "nep1921912"
+    ],
+    "vijaykanth": [
+      "nep1378588"
+    ],
+    "vijaynagar": [
+      "nep1628190"
+    ],
+    "vijayvargiya": [
+      "nep1804619"
+    ],
+    "vijaywargiya": [
+      "nep887775"
+    ],
+    "vishvanathan": [
+      "nep2197604"
+    ],
+    "visvanathan": [
+      "nep1197249"
+    ],
+    "viswanathan": [
+      "nep898683"
+    ],
+    "zorastrian": [
+      "nep1699434"
+    ]
+  },
+  "dictionary_limit": 500,
+  "dictionary_member": "nep_train.json",
+  "evaluation_ids_in_row_order": [
+    "nep816",
+    "nep817",
+    "nep818",
+    "nep819",
+    "nep820",
+    "nep821",
+    "nep822",
+    "nep823",
+    "nep824",
+    "nep825",
+    "nep826",
+    "nep827",
+    "nep828",
+    "nep829",
+    "nep830",
+    "nep831",
+    "nep832",
+    "nep833",
+    "nep834",
+    "nep835",
+    "nep836",
+    "nep837",
+    "nep838",
+    "nep839",
+    "nep840",
+    "nep841",
+    "nep842",
+    "nep843",
+    "nep844",
+    "nep845",
+    "nep846",
+    "nep847",
+    "nep848",
+    "nep849",
+    "nep850",
+    "nep851",
+    "nep852",
+    "nep853",
+    "nep854",
+    "nep855",
+    "nep856",
+    "nep857",
+    "nep858",
+    "nep859",
+    "nep860",
+    "nep861",
+    "nep862",
+    "nep863",
+    "nep864",
+    "nep865",
+    "nep866",
+    "nep867",
+    "nep868",
+    "nep869",
+    "nep870",
+    "nep871",
+    "nep872",
+    "nep873",
+    "nep874",
+    "nep875",
+    "nep876",
+    "nep877",
+    "nep878",
+    "nep879",
+    "nep880",
+    "nep881",
+    "nep882",
+    "nep883",
+    "nep884",
+    "nep885",
+    "nep886",
+    "nep887",
+    "nep888",
+    "nep889",
+    "nep890",
+    "nep891",
+    "nep892",
+    "nep893",
+    "nep894",
+    "nep895",
+    "nep896",
+    "nep897",
+    "nep898",
+    "nep899",
+    "nep900",
+    "nep901",
+    "nep902",
+    "nep903",
+    "nep904",
+    "nep905",
+    "nep906",
+    "nep907",
+    "nep908",
+    "nep909",
+    "nep910",
+    "nep911",
+    "nep912",
+    "nep913",
+    "nep914",
+    "nep915",
+    "nep916",
+    "nep917",
+    "nep918",
+    "nep919",
+    "nep920",
+    "nep921",
+    "nep922",
+    "nep923",
+    "nep924",
+    "nep925",
+    "nep926",
+    "nep927",
+    "nep928",
+    "nep929",
+    "nep930",
+    "nep931",
+    "nep932",
+    "nep933",
+    "nep934",
+    "nep935",
+    "nep936",
+    "nep937",
+    "nep938",
+    "nep939",
+    "nep940",
+    "nep941",
+    "nep942",
+    "nep943",
+    "nep944",
+    "nep945",
+    "nep946",
+    "nep947",
+    "nep948",
+    "nep949",
+    "nep950",
+    "nep951",
+    "nep952",
+    "nep953",
+    "nep954",
+    "nep955",
+    "nep956",
+    "nep957",
+    "nep958",
+    "nep959",
+    "nep960",
+    "nep961",
+    "nep962",
+    "nep963",
+    "nep964",
+    "nep965",
+    "nep966",
+    "nep967",
+    "nep968",
+    "nep969",
+    "nep970",
+    "nep971",
+    "nep972",
+    "nep973",
+    "nep974",
+    "nep975",
+    "nep976",
+    "nep977",
+    "nep978",
+    "nep979",
+    "nep980",
+    "nep981",
+    "nep982",
+    "nep983",
+    "nep984",
+    "nep985",
+    "nep986",
+    "nep987",
+    "nep988",
+    "nep989",
+    "nep990",
+    "nep991",
+    "nep992",
+    "nep993",
+    "nep994",
+    "nep995",
+    "nep996",
+    "nep997",
+    "nep998",
+    "nep999",
+    "nep1000",
+    "nep1001",
+    "nep1002",
+    "nep1003",
+    "nep1004",
+    "nep1005",
+    "nep1006",
+    "nep1007",
+    "nep1008",
+    "nep1009",
+    "nep1010",
+    "nep1011",
+    "nep1012",
+    "nep1013",
+    "nep1014",
+    "nep1015",
+    "nep1016",
+    "nep1017",
+    "nep1018",
+    "nep1019",
+    "nep1020",
+    "nep1021",
+    "nep1022",
+    "nep1023",
+    "nep1024",
+    "nep1025",
+    "nep1026",
+    "nep1027",
+    "nep1028",
+    "nep1029",
+    "nep1030",
+    "nep1031",
+    "nep1032",
+    "nep1033",
+    "nep1034",
+    "nep1035",
+    "nep1036",
+    "nep1037",
+    "nep1038",
+    "nep1039",
+    "nep1040",
+    "nep1041",
+    "nep1042",
+    "nep1043",
+    "nep1044",
+    "nep1045",
+    "nep1046",
+    "nep1047",
+    "nep1048",
+    "nep1049",
+    "nep1050",
+    "nep1051",
+    "nep1052",
+    "nep1053",
+    "nep1054",
+    "nep1055",
+    "nep1056",
+    "nep1057",
+    "nep1058",
+    "nep1059",
+    "nep1060",
+    "nep1061",
+    "nep1062",
+    "nep1063",
+    "nep1064",
+    "nep1065",
+    "nep1066",
+    "nep1067",
+    "nep1068",
+    "nep1069",
+    "nep1070",
+    "nep1071",
+    "nep1072",
+    "nep1073",
+    "nep1074",
+    "nep1075",
+    "nep1076",
+    "nep1077",
+    "nep1078",
+    "nep1079",
+    "nep1080",
+    "nep1081",
+    "nep1082",
+    "nep1083",
+    "nep1084",
+    "nep1085",
+    "nep1086",
+    "nep1087",
+    "nep1088",
+    "nep1089",
+    "nep1090",
+    "nep1091",
+    "nep1092",
+    "nep1093",
+    "nep1094",
+    "nep1095",
+    "nep1096",
+    "nep1097",
+    "nep1098",
+    "nep1099",
+    "nep1100",
+    "nep1101",
+    "nep1102",
+    "nep1103",
+    "nep1104",
+    "nep1105",
+    "nep1106",
+    "nep1107",
+    "nep1108",
+    "nep1109",
+    "nep1110",
+    "nep1111",
+    "nep1112",
+    "nep1113",
+    "nep1114",
+    "nep1115",
+    "nep1116",
+    "nep1117",
+    "nep1118",
+    "nep1119",
+    "nep1120",
+    "nep1121",
+    "nep1122",
+    "nep1123",
+    "nep1124",
+    "nep1125",
+    "nep1126",
+    "nep1127",
+    "nep1128",
+    "nep1129",
+    "nep1130",
+    "nep1131",
+    "nep1132",
+    "nep1133",
+    "nep1134",
+    "nep1135",
+    "nep1136",
+    "nep1137",
+    "nep1138",
+    "nep1139",
+    "nep1140",
+    "nep1141",
+    "nep1142",
+    "nep1143",
+    "nep1144",
+    "nep1145",
+    "nep1146",
+    "nep1147",
+    "nep1148",
+    "nep1149",
+    "nep1150",
+    "nep1151",
+    "nep1152",
+    "nep1153",
+    "nep1154",
+    "nep1155",
+    "nep1156",
+    "nep1157",
+    "nep1158",
+    "nep1159",
+    "nep1160",
+    "nep1161",
+    "nep1162",
+    "nep1163",
+    "nep1164",
+    "nep1165",
+    "nep1166",
+    "nep1167",
+    "nep1168",
+    "nep1169",
+    "nep1170",
+    "nep1171",
+    "nep1172",
+    "nep1173",
+    "nep1174",
+    "nep1175",
+    "nep1176",
+    "nep1177",
+    "nep1178",
+    "nep1179",
+    "nep1180",
+    "nep1181",
+    "nep1182",
+    "nep1183",
+    "nep1184",
+    "nep1185",
+    "nep1186",
+    "nep1187",
+    "nep1188",
+    "nep1189",
+    "nep1190",
+    "nep1191",
+    "nep1192",
+    "nep1193",
+    "nep1194",
+    "nep1195",
+    "nep1196",
+    "nep1197",
+    "nep1198",
+    "nep1199",
+    "nep1200",
+    "nep1201",
+    "nep1202",
+    "nep1203",
+    "nep1204",
+    "nep1205",
+    "nep1206",
+    "nep1207",
+    "nep1208",
+    "nep1209",
+    "nep1210",
+    "nep1211",
+    "nep1212",
+    "nep1213",
+    "nep1214",
+    "nep1215",
+    "nep1216",
+    "nep1217",
+    "nep1218",
+    "nep1219",
+    "nep1220",
+    "nep1221",
+    "nep1222",
+    "nep1223",
+    "nep1224",
+    "nep1225",
+    "nep1226",
+    "nep1227",
+    "nep1228",
+    "nep1229",
+    "nep1230",
+    "nep1231",
+    "nep1232",
+    "nep1233",
+    "nep1234",
+    "nep1235",
+    "nep1236",
+    "nep1237",
+    "nep1238",
+    "nep1239",
+    "nep1240",
+    "nep1241",
+    "nep1242",
+    "nep1243",
+    "nep1244",
+    "nep1245",
+    "nep1246",
+    "nep1247",
+    "nep1248",
+    "nep1249",
+    "nep1250",
+    "nep1251",
+    "nep1252",
+    "nep1253",
+    "nep1254",
+    "nep1255",
+    "nep1256",
+    "nep1257",
+    "nep1258",
+    "nep1259",
+    "nep1260",
+    "nep1261",
+    "nep1262",
+    "nep1263",
+    "nep1264",
+    "nep1265",
+    "nep1266",
+    "nep1267",
+    "nep1268",
+    "nep1269",
+    "nep1270",
+    "nep1271",
+    "nep1272",
+    "nep1273",
+    "nep1274",
+    "nep1275",
+    "nep1276",
+    "nep1277",
+    "nep1278",
+    "nep1279",
+    "nep1280",
+    "nep1281",
+    "nep1282",
+    "nep1283",
+    "nep1284",
+    "nep1285",
+    "nep1286",
+    "nep1287",
+    "nep1288",
+    "nep1289",
+    "nep1290",
+    "nep1291",
+    "nep1292",
+    "nep1293",
+    "nep1294",
+    "nep1295",
+    "nep1296",
+    "nep1297",
+    "nep1298",
+    "nep1299",
+    "nep1300",
+    "nep1301",
+    "nep1302",
+    "nep1303",
+    "nep1304",
+    "nep1305",
+    "nep1306",
+    "nep1307",
+    "nep1308",
+    "nep1309",
+    "nep1310",
+    "nep1311",
+    "nep1312",
+    "nep1313",
+    "nep1314",
+    "nep1315",
+    "nep1316",
+    "nep1317",
+    "nep1318",
+    "nep1319",
+    "nep1320",
+    "nep1321",
+    "nep1322",
+    "nep1323",
+    "nep1324",
+    "nep1325",
+    "nep1326",
+    "nep1327",
+    "nep1328",
+    "nep1329",
+    "nep1330",
+    "nep1331",
+    "nep1332",
+    "nep1333",
+    "nep1334",
+    "nep1335",
+    "nep1336",
+    "nep1337",
+    "nep1338",
+    "nep1339",
+    "nep1340",
+    "nep1341",
+    "nep1342",
+    "nep1343",
+    "nep1344",
+    "nep1345",
+    "nep1346",
+    "nep1347",
+    "nep1348",
+    "nep1349",
+    "nep1350",
+    "nep1351",
+    "nep1352",
+    "nep1353",
+    "nep1354",
+    "nep1355",
+    "nep1356",
+    "nep1357",
+    "nep1358",
+    "nep1359",
+    "nep1360",
+    "nep1361",
+    "nep1362",
+    "nep1363",
+    "nep1364",
+    "nep1365",
+    "nep1366",
+    "nep1367",
+    "nep1368",
+    "nep1369",
+    "nep1370",
+    "nep1371",
+    "nep1372",
+    "nep1373",
+    "nep1374",
+    "nep1375",
+    "nep1376",
+    "nep1377",
+    "nep1378",
+    "nep1379",
+    "nep1380",
+    "nep1381",
+    "nep1382",
+    "nep1383",
+    "nep1384",
+    "nep1385",
+    "nep1386",
+    "nep1387",
+    "nep1388",
+    "nep1389",
+    "nep1390",
+    "nep1391",
+    "nep1392",
+    "nep1393",
+    "nep1394",
+    "nep1395",
+    "nep1396",
+    "nep1397",
+    "nep1398",
+    "nep1399",
+    "nep1400",
+    "nep1401",
+    "nep1402",
+    "nep1403",
+    "nep1404",
+    "nep1405",
+    "nep1406",
+    "nep1407",
+    "nep1408",
+    "nep1409",
+    "nep1410",
+    "nep1411",
+    "nep1412",
+    "nep1413",
+    "nep1414",
+    "nep1415",
+    "nep1416",
+    "nep1417",
+    "nep1418",
+    "nep1419",
+    "nep1420",
+    "nep1421",
+    "nep1422",
+    "nep1423",
+    "nep1424",
+    "nep1425",
+    "nep1426",
+    "nep1427",
+    "nep1428",
+    "nep1429",
+    "nep1430",
+    "nep1431",
+    "nep1432",
+    "nep1433",
+    "nep1434",
+    "nep1435",
+    "nep1436",
+    "nep1437",
+    "nep1438",
+    "nep1439",
+    "nep1440",
+    "nep1441",
+    "nep1442",
+    "nep1443",
+    "nep1444",
+    "nep1445",
+    "nep1446",
+    "nep1447",
+    "nep1448",
+    "nep1449",
+    "nep1450",
+    "nep1451",
+    "nep1452",
+    "nep1453",
+    "nep1454",
+    "nep1455",
+    "nep1456",
+    "nep1457",
+    "nep1458",
+    "nep1459",
+    "nep1460",
+    "nep1461",
+    "nep1462",
+    "nep1463",
+    "nep1464",
+    "nep1465",
+    "nep1466",
+    "nep1467",
+    "nep1468",
+    "nep1469",
+    "nep1470",
+    "nep1471",
+    "nep1472",
+    "nep1473",
+    "nep1474",
+    "nep1475",
+    "nep1476",
+    "nep1477",
+    "nep1478",
+    "nep1479",
+    "nep1480",
+    "nep1481",
+    "nep1482",
+    "nep1483",
+    "nep1484",
+    "nep1485",
+    "nep1486",
+    "nep1487",
+    "nep1488",
+    "nep1489",
+    "nep1490",
+    "nep1491",
+    "nep1492",
+    "nep1493",
+    "nep1494",
+    "nep1495",
+    "nep1496",
+    "nep1497",
+    "nep1498",
+    "nep1499",
+    "nep1500",
+    "nep1501",
+    "nep1502",
+    "nep1503",
+    "nep1504",
+    "nep1505",
+    "nep1506",
+    "nep1507",
+    "nep1508",
+    "nep1509",
+    "nep1510",
+    "nep1511",
+    "nep1512",
+    "nep1513",
+    "nep1514",
+    "nep1515",
+    "nep1516",
+    "nep1517",
+    "nep1518",
+    "nep1519",
+    "nep1520",
+    "nep1521",
+    "nep1522",
+    "nep1523",
+    "nep1524",
+    "nep1525",
+    "nep1526",
+    "nep1527",
+    "nep1528",
+    "nep1529",
+    "nep1530",
+    "nep1531",
+    "nep1532",
+    "nep1533",
+    "nep1534",
+    "nep1535",
+    "nep1536",
+    "nep1537",
+    "nep1538",
+    "nep1539",
+    "nep1540",
+    "nep1541",
+    "nep1542",
+    "nep1543",
+    "nep1544",
+    "nep1545",
+    "nep1546",
+    "nep1547",
+    "nep1548",
+    "nep1549",
+    "nep1550",
+    "nep1551",
+    "nep1552",
+    "nep1553",
+    "nep1554",
+    "nep1555",
+    "nep1556",
+    "nep1557",
+    "nep1558",
+    "nep1559",
+    "nep1560",
+    "nep1561",
+    "nep1562",
+    "nep1563",
+    "nep1564",
+    "nep1565",
+    "nep1566",
+    "nep1567",
+    "nep1568",
+    "nep1569",
+    "nep1570",
+    "nep1571",
+    "nep1572",
+    "nep1573",
+    "nep1574",
+    "nep1575",
+    "nep1576",
+    "nep1577",
+    "nep1578",
+    "nep1579",
+    "nep1580",
+    "nep1581",
+    "nep1582",
+    "nep1583",
+    "nep1584",
+    "nep1585",
+    "nep1586",
+    "nep1587",
+    "nep1588",
+    "nep1589",
+    "nep1590",
+    "nep1591",
+    "nep1592",
+    "nep1593",
+    "nep1594",
+    "nep1595",
+    "nep1596",
+    "nep1597",
+    "nep1598",
+    "nep1599",
+    "nep1600",
+    "nep1601",
+    "nep1602",
+    "nep1603",
+    "nep1604",
+    "nep1605",
+    "nep1606",
+    "nep1607",
+    "nep1608",
+    "nep1609",
+    "nep1610",
+    "nep1611",
+    "nep1612",
+    "nep1613",
+    "nep1614",
+    "nep1615",
+    "nep1616",
+    "nep1617",
+    "nep1618",
+    "nep1619",
+    "nep1620",
+    "nep1621",
+    "nep1622",
+    "nep1623",
+    "nep1624",
+    "nep1625",
+    "nep1626",
+    "nep1627",
+    "nep1628",
+    "nep1629",
+    "nep1630",
+    "nep1631",
+    "nep1632",
+    "nep1633",
+    "nep1634",
+    "nep1635",
+    "nep1636",
+    "nep1637",
+    "nep1638",
+    "nep1639",
+    "nep1640",
+    "nep1641",
+    "nep1642",
+    "nep1643",
+    "nep1644",
+    "nep1645",
+    "nep1646",
+    "nep1647",
+    "nep1648",
+    "nep1649",
+    "nep1650",
+    "nep1651",
+    "nep1652",
+    "nep1653",
+    "nep1654",
+    "nep1655",
+    "nep1656",
+    "nep1657",
+    "nep1658",
+    "nep1659",
+    "nep1660",
+    "nep1661",
+    "nep1662",
+    "nep1663",
+    "nep1664",
+    "nep1665",
+    "nep1666",
+    "nep1667",
+    "nep1668",
+    "nep1669",
+    "nep1670",
+    "nep1671",
+    "nep1672",
+    "nep1673",
+    "nep1674",
+    "nep1675",
+    "nep1676",
+    "nep1677",
+    "nep1678",
+    "nep1679",
+    "nep1680",
+    "nep1681",
+    "nep1682",
+    "nep1683",
+    "nep1684",
+    "nep1685",
+    "nep1686",
+    "nep1687",
+    "nep1688",
+    "nep1689",
+    "nep1690",
+    "nep1691",
+    "nep1692",
+    "nep1693",
+    "nep1694",
+    "nep1695",
+    "nep1696",
+    "nep1697",
+    "nep1698",
+    "nep1699",
+    "nep1700",
+    "nep1701",
+    "nep1702",
+    "nep1703",
+    "nep1704",
+    "nep1705",
+    "nep1706",
+    "nep1707",
+    "nep1708",
+    "nep1709",
+    "nep1710",
+    "nep1711",
+    "nep1712",
+    "nep1713",
+    "nep1714",
+    "nep1715",
+    "nep1716",
+    "nep1717",
+    "nep1718",
+    "nep1719",
+    "nep1720",
+    "nep1721",
+    "nep1722",
+    "nep1723",
+    "nep1724",
+    "nep1725",
+    "nep1726",
+    "nep1727",
+    "nep1728",
+    "nep1729",
+    "nep1730",
+    "nep1731",
+    "nep1732",
+    "nep1733",
+    "nep1734",
+    "nep1735",
+    "nep1736",
+    "nep1737",
+    "nep1738",
+    "nep1739",
+    "nep1740",
+    "nep1741",
+    "nep1742",
+    "nep1743",
+    "nep1744",
+    "nep1745",
+    "nep1746",
+    "nep1747",
+    "nep1748",
+    "nep1749",
+    "nep1750",
+    "nep1751",
+    "nep1752",
+    "nep1753",
+    "nep1754",
+    "nep1755",
+    "nep1756",
+    "nep1757",
+    "nep1758",
+    "nep1759",
+    "nep1760",
+    "nep1761",
+    "nep1762",
+    "nep1763",
+    "nep1764",
+    "nep1765",
+    "nep1766",
+    "nep1767",
+    "nep1768",
+    "nep1769",
+    "nep1770",
+    "nep1771",
+    "nep1772",
+    "nep1773",
+    "nep1774",
+    "nep1775",
+    "nep1776",
+    "nep1777",
+    "nep1778",
+    "nep1779",
+    "nep1780",
+    "nep1781",
+    "nep1782",
+    "nep1783",
+    "nep1784",
+    "nep1785",
+    "nep1786",
+    "nep1787",
+    "nep1788",
+    "nep1789",
+    "nep1790",
+    "nep1791",
+    "nep1792",
+    "nep1793",
+    "nep1794",
+    "nep1795",
+    "nep1796",
+    "nep1797",
+    "nep1798",
+    "nep1799",
+    "nep1800",
+    "nep1801",
+    "nep1802",
+    "nep1803",
+    "nep1804",
+    "nep1805",
+    "nep1806",
+    "nep1807",
+    "nep1808",
+    "nep1809",
+    "nep1810",
+    "nep1811",
+    "nep1812",
+    "nep1813",
+    "nep1814",
+    "nep1815",
+    "nep1816",
+    "nep1817",
+    "nep1818",
+    "nep1819",
+    "nep1820",
+    "nep1821",
+    "nep1822",
+    "nep1823",
+    "nep1824",
+    "nep1825",
+    "nep1826",
+    "nep1827",
+    "nep1828",
+    "nep1829",
+    "nep1830",
+    "nep1831",
+    "nep1832",
+    "nep1833",
+    "nep1834",
+    "nep1835",
+    "nep1836",
+    "nep1837",
+    "nep1838",
+    "nep1839",
+    "nep1840",
+    "nep1841",
+    "nep1842",
+    "nep1843",
+    "nep1844",
+    "nep1845",
+    "nep1846",
+    "nep1847",
+    "nep1848",
+    "nep1849",
+    "nep1850",
+    "nep1851",
+    "nep1852",
+    "nep1853",
+    "nep1854",
+    "nep1855",
+    "nep1856",
+    "nep1857",
+    "nep1858",
+    "nep1859",
+    "nep1860",
+    "nep1861",
+    "nep1862",
+    "nep1863",
+    "nep1864",
+    "nep1865",
+    "nep1866",
+    "nep1867",
+    "nep1868",
+    "nep1869",
+    "nep1870",
+    "nep1871",
+    "nep1872",
+    "nep1873",
+    "nep1874",
+    "nep1875",
+    "nep1876",
+    "nep1877",
+    "nep1878",
+    "nep1879",
+    "nep1880",
+    "nep1881",
+    "nep1882",
+    "nep1883",
+    "nep1884",
+    "nep1885",
+    "nep1886",
+    "nep1887",
+    "nep1888",
+    "nep1889",
+    "nep1890",
+    "nep1891",
+    "nep1892",
+    "nep1893",
+    "nep1894",
+    "nep1895",
+    "nep1896",
+    "nep1897",
+    "nep1898",
+    "nep1899",
+    "nep1900",
+    "nep1901",
+    "nep1902",
+    "nep1903",
+    "nep1904",
+    "nep1905",
+    "nep1906",
+    "nep1907",
+    "nep1908",
+    "nep1909",
+    "nep1910",
+    "nep1911",
+    "nep1912",
+    "nep1913",
+    "nep1914",
+    "nep1915",
+    "nep1916",
+    "nep1917",
+    "nep1918",
+    "nep1919",
+    "nep1920",
+    "nep1921",
+    "nep1922",
+    "nep1923",
+    "nep1924",
+    "nep1925",
+    "nep1926",
+    "nep1927",
+    "nep1928",
+    "nep1929",
+    "nep1930",
+    "nep1931",
+    "nep1932",
+    "nep1933",
+    "nep1934",
+    "nep1935",
+    "nep1936",
+    "nep1937",
+    "nep1938",
+    "nep1939",
+    "nep1940",
+    "nep1941",
+    "nep1942",
+    "nep1943",
+    "nep1944",
+    "nep1945",
+    "nep1946",
+    "nep1947",
+    "nep1948",
+    "nep1949",
+    "nep1950",
+    "nep1951",
+    "nep1952",
+    "nep1953",
+    "nep1954",
+    "nep1955",
+    "nep1956",
+    "nep1957",
+    "nep1958",
+    "nep1959",
+    "nep1960",
+    "nep1961",
+    "nep1962",
+    "nep1963",
+    "nep1964",
+    "nep1965",
+    "nep1966",
+    "nep1967",
+    "nep1968",
+    "nep1969",
+    "nep1970",
+    "nep1971",
+    "nep1972",
+    "nep1973",
+    "nep1974",
+    "nep1975",
+    "nep1976",
+    "nep1977",
+    "nep1978",
+    "nep1979",
+    "nep1980",
+    "nep1981",
+    "nep1982",
+    "nep1983",
+    "nep1984",
+    "nep1985",
+    "nep1986",
+    "nep1987",
+    "nep1988",
+    "nep1989",
+    "nep1990",
+    "nep1991",
+    "nep1992",
+    "nep1993",
+    "nep1994",
+    "nep1995",
+    "nep1996",
+    "nep1997",
+    "nep1998",
+    "nep1999",
+    "nep2000",
+    "nep2001",
+    "nep2002",
+    "nep2003",
+    "nep2004",
+    "nep2005",
+    "nep2006",
+    "nep2007",
+    "nep2008",
+    "nep2009",
+    "nep2010",
+    "nep2011",
+    "nep2012",
+    "nep2013",
+    "nep2014",
+    "nep2015",
+    "nep2016",
+    "nep2017",
+    "nep2018",
+    "nep2019",
+    "nep2020",
+    "nep2021",
+    "nep2022",
+    "nep2023",
+    "nep2024",
+    "nep2025",
+    "nep2026",
+    "nep2027",
+    "nep2028",
+    "nep2029",
+    "nep2030",
+    "nep2031",
+    "nep2032",
+    "nep2033",
+    "nep2034",
+    "nep2035",
+    "nep2036",
+    "nep2037",
+    "nep2038",
+    "nep2039",
+    "nep2040",
+    "nep2041",
+    "nep2042",
+    "nep2043",
+    "nep2044",
+    "nep2045",
+    "nep2046",
+    "nep2047",
+    "nep2048",
+    "nep2049",
+    "nep2050",
+    "nep2051",
+    "nep2052",
+    "nep2053",
+    "nep2054",
+    "nep2055",
+    "nep2056",
+    "nep2057",
+    "nep2058",
+    "nep2059",
+    "nep2060",
+    "nep2061",
+    "nep2062",
+    "nep2063",
+    "nep2064",
+    "nep2065",
+    "nep2066",
+    "nep2067",
+    "nep2068",
+    "nep2069",
+    "nep2070",
+    "nep2071",
+    "nep2072",
+    "nep2073",
+    "nep2074",
+    "nep2075",
+    "nep2076",
+    "nep2077",
+    "nep2078",
+    "nep2079",
+    "nep2080",
+    "nep2081",
+    "nep2082",
+    "nep2083",
+    "nep2084",
+    "nep2085",
+    "nep2086",
+    "nep2087",
+    "nep2088",
+    "nep2089",
+    "nep2090",
+    "nep2091",
+    "nep2092",
+    "nep2093",
+    "nep2094",
+    "nep2095",
+    "nep2096",
+    "nep2097",
+    "nep2098",
+    "nep2099",
+    "nep2100",
+    "nep2101",
+    "nep2102",
+    "nep2103",
+    "nep2104",
+    "nep2105",
+    "nep2106",
+    "nep2107",
+    "nep2108",
+    "nep2109",
+    "nep2110",
+    "nep2111",
+    "nep2112",
+    "nep2113",
+    "nep2114",
+    "nep2115",
+    "nep2116",
+    "nep2117",
+    "nep2118",
+    "nep2119",
+    "nep2120",
+    "nep2121",
+    "nep2122",
+    "nep2123",
+    "nep2124",
+    "nep2125",
+    "nep2126",
+    "nep2127",
+    "nep2128",
+    "nep2129",
+    "nep2130",
+    "nep2131",
+    "nep2132",
+    "nep2133",
+    "nep2134",
+    "nep2135",
+    "nep2136",
+    "nep2137",
+    "nep2138",
+    "nep2139",
+    "nep2140",
+    "nep2141",
+    "nep2142",
+    "nep2143",
+    "nep2144",
+    "nep2145",
+    "nep2146",
+    "nep2147",
+    "nep2148",
+    "nep2149",
+    "nep2150",
+    "nep2151",
+    "nep2152",
+    "nep2153",
+    "nep2154",
+    "nep2155",
+    "nep2156",
+    "nep2157",
+    "nep2158",
+    "nep2159",
+    "nep2160",
+    "nep2161",
+    "nep2162",
+    "nep2163",
+    "nep2164",
+    "nep2165",
+    "nep2166",
+    "nep2167",
+    "nep2168",
+    "nep2169",
+    "nep2170",
+    "nep2171",
+    "nep2172",
+    "nep2173",
+    "nep2174",
+    "nep2175",
+    "nep2176",
+    "nep2177",
+    "nep2178",
+    "nep2179",
+    "nep2180",
+    "nep2181",
+    "nep2182",
+    "nep2183",
+    "nep2184",
+    "nep2185",
+    "nep2186",
+    "nep2187",
+    "nep2188",
+    "nep2189",
+    "nep2190",
+    "nep2191",
+    "nep2192",
+    "nep2193",
+    "nep2194",
+    "nep2195",
+    "nep2196",
+    "nep2197",
+    "nep2198",
+    "nep2199",
+    "nep2200",
+    "nep2201",
+    "nep2202",
+    "nep2203",
+    "nep2204",
+    "nep2205",
+    "nep2206",
+    "nep2207",
+    "nep2208",
+    "nep2209",
+    "nep2210",
+    "nep2211",
+    "nep2212",
+    "nep2213",
+    "nep2214",
+    "nep2215",
+    "nep2216",
+    "nep2217",
+    "nep2218",
+    "nep2219",
+    "nep2220",
+    "nep2221",
+    "nep2222",
+    "nep2223",
+    "nep2224",
+    "nep2225",
+    "nep2226",
+    "nep2227",
+    "nep2228",
+    "nep2229",
+    "nep2230",
+    "nep2231",
+    "nep2232",
+    "nep2233",
+    "nep2234",
+    "nep2235",
+    "nep2236",
+    "nep2237",
+    "nep2238",
+    "nep2239",
+    "nep2240",
+    "nep2241",
+    "nep2242",
+    "nep2243",
+    "nep2244",
+    "nep2245",
+    "nep2246",
+    "nep2247",
+    "nep2248",
+    "nep2249",
+    "nep2250",
+    "nep2251",
+    "nep2252",
+    "nep2253",
+    "nep2254",
+    "nep2255",
+    "nep2256",
+    "nep2257",
+    "nep2258",
+    "nep2259",
+    "nep2260",
+    "nep2261",
+    "nep2262",
+    "nep2263",
+    "nep2264",
+    "nep2265",
+    "nep2266",
+    "nep2267",
+    "nep2268",
+    "nep2269",
+    "nep2270",
+    "nep2271",
+    "nep2272",
+    "nep2273",
+    "nep2274",
+    "nep2275",
+    "nep2276",
+    "nep2277",
+    "nep2278",
+    "nep2279",
+    "nep2280",
+    "nep2281",
+    "nep2282",
+    "nep2283",
+    "nep2284",
+    "nep2285",
+    "nep2286",
+    "nep2287",
+    "nep2288",
+    "nep2289",
+    "nep2290",
+    "nep2291",
+    "nep2292",
+    "nep2293",
+    "nep2294",
+    "nep2295",
+    "nep2296",
+    "nep2297",
+    "nep2298",
+    "nep2299",
+    "nep2300",
+    "nep2301",
+    "nep2302",
+    "nep2303",
+    "nep2304",
+    "nep2305",
+    "nep2306",
+    "nep2307",
+    "nep2308",
+    "nep2309",
+    "nep2310",
+    "nep2311",
+    "nep2312",
+    "nep2313",
+    "nep2314",
+    "nep2315",
+    "nep2316",
+    "nep2317",
+    "nep2318",
+    "nep2319",
+    "nep2320",
+    "nep2321",
+    "nep2322",
+    "nep2323",
+    "nep2324",
+    "nep2325",
+    "nep2326",
+    "nep2327",
+    "nep2328",
+    "nep2329",
+    "nep2330",
+    "nep2331",
+    "nep2332",
+    "nep2333",
+    "nep2334",
+    "nep2335",
+    "nep2336",
+    "nep2337",
+    "nep2338",
+    "nep2339",
+    "nep2340",
+    "nep2341",
+    "nep2342",
+    "nep2343",
+    "nep2344",
+    "nep2345",
+    "nep2346",
+    "nep2347",
+    "nep2348",
+    "nep2349",
+    "nep2350",
+    "nep2351",
+    "nep2352",
+    "nep2353",
+    "nep2354",
+    "nep2355",
+    "nep2356",
+    "nep2357",
+    "nep2358",
+    "nep2359",
+    "nep2360",
+    "nep2361",
+    "nep2362",
+    "nep2363",
+    "nep2364",
+    "nep2365",
+    "nep2366",
+    "nep2367",
+    "nep2368",
+    "nep2369",
+    "nep2370",
+    "nep2371",
+    "nep2372",
+    "nep2373",
+    "nep2374",
+    "nep2375",
+    "nep2376",
+    "nep2377",
+    "nep2378",
+    "nep2379",
+    "nep2380",
+    "nep2381",
+    "nep2382",
+    "nep2383",
+    "nep2384",
+    "nep2385",
+    "nep2386",
+    "nep2387",
+    "nep2388",
+    "nep2389",
+    "nep2390",
+    "nep2391",
+    "nep2392",
+    "nep2393",
+    "nep2394",
+    "nep2395",
+    "nep2396",
+    "nep2397",
+    "nep2398",
+    "nep2399",
+    "nep2400",
+    "nep2401",
+    "nep2402",
+    "nep2403",
+    "nep2404",
+    "nep2405",
+    "nep2406",
+    "nep2407",
+    "nep2408",
+    "nep2409",
+    "nep2410",
+    "nep2411",
+    "nep2412",
+    "nep2413",
+    "nep2414",
+    "nep2415",
+    "nep2416",
+    "nep2417",
+    "nep2418",
+    "nep2419",
+    "nep2420",
+    "nep2421",
+    "nep2422",
+    "nep2423",
+    "nep2424",
+    "nep2425",
+    "nep2426",
+    "nep2427",
+    "nep2428",
+    "nep2429",
+    "nep2430",
+    "nep2431",
+    "nep2432",
+    "nep2433",
+    "nep2434",
+    "nep2435",
+    "nep2436",
+    "nep2437",
+    "nep2438",
+    "nep2439",
+    "nep2440",
+    "nep2441",
+    "nep2442",
+    "nep2443",
+    "nep2444",
+    "nep2445",
+    "nep2446",
+    "nep2447",
+    "nep2448",
+    "nep2449",
+    "nep2450",
+    "nep2451",
+    "nep2452",
+    "nep2453",
+    "nep2454",
+    "nep2455",
+    "nep2456",
+    "nep2457",
+    "nep2458",
+    "nep2459",
+    "nep2460",
+    "nep2461",
+    "nep2462",
+    "nep2463",
+    "nep2464",
+    "nep2465",
+    "nep2466",
+    "nep2467",
+    "nep2468",
+    "nep2469",
+    "nep2470",
+    "nep2471",
+    "nep2472",
+    "nep2473",
+    "nep2474",
+    "nep2475",
+    "nep2476",
+    "nep2477",
+    "nep2478",
+    "nep2479",
+    "nep2480",
+    "nep2481",
+    "nep2482",
+    "nep2483",
+    "nep2484",
+    "nep2485",
+    "nep2486",
+    "nep2487",
+    "nep2488",
+    "nep2489",
+    "nep2490",
+    "nep2491",
+    "nep2492",
+    "nep2493",
+    "nep2494",
+    "nep2495",
+    "nep2496",
+    "nep2497",
+    "nep2498",
+    "nep2499",
+    "nep2500",
+    "nep2501",
+    "nep2502",
+    "nep2503",
+    "nep2504",
+    "nep2505",
+    "nep2506",
+    "nep2507",
+    "nep2508",
+    "nep2509",
+    "nep2510",
+    "nep2511",
+    "nep2512",
+    "nep2513",
+    "nep2514",
+    "nep2515",
+    "nep2516",
+    "nep2517",
+    "nep2518",
+    "nep2519",
+    "nep2520",
+    "nep2521",
+    "nep2522",
+    "nep2523",
+    "nep2524",
+    "nep2525",
+    "nep2526",
+    "nep2527",
+    "nep2528",
+    "nep2529",
+    "nep2530",
+    "nep2531",
+    "nep2532",
+    "nep2533",
+    "nep2534",
+    "nep2535",
+    "nep2536",
+    "nep2537",
+    "nep2538",
+    "nep2539",
+    "nep2540",
+    "nep2541",
+    "nep2542",
+    "nep2543",
+    "nep2544",
+    "nep2545",
+    "nep2546",
+    "nep2547",
+    "nep2548",
+    "nep2549",
+    "nep2550",
+    "nep2551",
+    "nep2552",
+    "nep2553",
+    "nep2554",
+    "nep2555",
+    "nep2556",
+    "nep2557",
+    "nep2558",
+    "nep2559",
+    "nep2560",
+    "nep2561",
+    "nep2562",
+    "nep2563",
+    "nep2564",
+    "nep2565",
+    "nep2566",
+    "nep2567",
+    "nep2568",
+    "nep2569",
+    "nep2570",
+    "nep2571",
+    "nep2572",
+    "nep2573",
+    "nep2574",
+    "nep2575",
+    "nep2576",
+    "nep2577",
+    "nep2578",
+    "nep2579",
+    "nep2580",
+    "nep2581",
+    "nep2582",
+    "nep2583",
+    "nep2584",
+    "nep2585",
+    "nep2586",
+    "nep2587",
+    "nep2588",
+    "nep2589",
+    "nep2590",
+    "nep2591",
+    "nep2592",
+    "nep2593",
+    "nep2594",
+    "nep2595",
+    "nep2596",
+    "nep2597",
+    "nep2598",
+    "nep2599",
+    "nep2600",
+    "nep2601",
+    "nep2602",
+    "nep2603",
+    "nep2604",
+    "nep2605",
+    "nep2606",
+    "nep2607",
+    "nep2608",
+    "nep2609",
+    "nep2610",
+    "nep2611",
+    "nep2612",
+    "nep2613",
+    "nep2614",
+    "nep2615",
+    "nep2616",
+    "nep2617",
+    "nep2618",
+    "nep2619",
+    "nep2620",
+    "nep2621",
+    "nep2622",
+    "nep2623",
+    "nep2624",
+    "nep2625",
+    "nep2626",
+    "nep2627",
+    "nep2628",
+    "nep2629",
+    "nep2630",
+    "nep2631",
+    "nep2632",
+    "nep2633",
+    "nep2634",
+    "nep2635",
+    "nep2636",
+    "nep2637",
+    "nep2638",
+    "nep2639",
+    "nep2640",
+    "nep2641",
+    "nep2642",
+    "nep2643",
+    "nep2644",
+    "nep2645",
+    "nep2646",
+    "nep2647",
+    "nep2648",
+    "nep2649",
+    "nep2650",
+    "nep2651",
+    "nep2652",
+    "nep2653",
+    "nep2654",
+    "nep2655",
+    "nep2656",
+    "nep2657",
+    "nep2658",
+    "nep2659",
+    "nep2660",
+    "nep2661",
+    "nep2662",
+    "nep2663",
+    "nep2664",
+    "nep2665",
+    "nep2666",
+    "nep2667",
+    "nep2668",
+    "nep2669",
+    "nep2670",
+    "nep2671",
+    "nep2672",
+    "nep2673",
+    "nep2674",
+    "nep2675",
+    "nep2676",
+    "nep2677",
+    "nep2678",
+    "nep2679",
+    "nep2680",
+    "nep2681",
+    "nep2682",
+    "nep2683",
+    "nep2684",
+    "nep2685",
+    "nep2686",
+    "nep2687",
+    "nep2688",
+    "nep2689",
+    "nep2690",
+    "nep2691",
+    "nep2692",
+    "nep2693",
+    "nep2694",
+    "nep2695",
+    "nep2696",
+    "nep2697",
+    "nep2698",
+    "nep2699",
+    "nep2700",
+    "nep2701",
+    "nep2702",
+    "nep2703",
+    "nep2704",
+    "nep2705",
+    "nep2706",
+    "nep2707",
+    "nep2708",
+    "nep2709",
+    "nep2710",
+    "nep2711",
+    "nep2712",
+    "nep2713",
+    "nep2714",
+    "nep2715",
+    "nep2716",
+    "nep2717",
+    "nep2718",
+    "nep2719",
+    "nep2720",
+    "nep2721",
+    "nep2722",
+    "nep2723",
+    "nep2724",
+    "nep2725",
+    "nep2726",
+    "nep2727",
+    "nep2728",
+    "nep2729",
+    "nep2730",
+    "nep2731",
+    "nep2732",
+    "nep2733",
+    "nep2734",
+    "nep2735",
+    "nep2736",
+    "nep2737",
+    "nep2738",
+    "nep2739",
+    "nep2740",
+    "nep2741",
+    "nep2742",
+    "nep2743",
+    "nep2744",
+    "nep2745",
+    "nep2746",
+    "nep2747",
+    "nep2748",
+    "nep2749",
+    "nep2750",
+    "nep2751",
+    "nep2752",
+    "nep2753",
+    "nep2754",
+    "nep2755",
+    "nep2756",
+    "nep2757",
+    "nep2758",
+    "nep2759",
+    "nep2760",
+    "nep2761",
+    "nep2762",
+    "nep2763",
+    "nep2764",
+    "nep2765",
+    "nep2766",
+    "nep2767",
+    "nep2768",
+    "nep2769",
+    "nep2770",
+    "nep2771",
+    "nep2772",
+    "nep2773",
+    "nep2774",
+    "nep2775",
+    "nep2776",
+    "nep2777",
+    "nep2778",
+    "nep2779",
+    "nep2780",
+    "nep2781",
+    "nep2782",
+    "nep2783",
+    "nep2784",
+    "nep2785",
+    "nep2786",
+    "nep2787",
+    "nep2788",
+    "nep2789",
+    "nep2790",
+    "nep2791",
+    "nep2792",
+    "nep2793",
+    "nep2794",
+    "nep2795",
+    "nep2796",
+    "nep2797",
+    "nep2798",
+    "nep2799",
+    "nep2800",
+    "nep2801",
+    "nep2802",
+    "nep2803",
+    "nep2804"
+  ],
+  "evaluation_member": "nep_valid.json",
+  "license": "CC0-1.0",
+  "member_sha256": {
+    "nep_train.json": "55f6ca38b30c6fab0b5b8a11eefd2bb2be3cbce633c93a3b03215ec5675810b4",
+    "nep_valid.json": "9bc1c65df08c5f41eb61ffeaf631bf1bc3820c64ef71ae54b4868c5ac3ea9be7"
+  },
+  "revision": "e418c1fc928d9f5393af33268472cf20c1891be8",
+  "source": "https://huggingface.co/datasets/ai4bharat/Aksharantar/resolve/e418c1fc928d9f5393af33268472cf20c1891be8/nep.zip",
+  "upstream_source": "IndicCorp"
+}

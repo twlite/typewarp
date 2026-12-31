@@ -1,0 +1,48 @@
+/* Typewarp: all registered language packs */
+
+@font-face {
+  font-family: "Typewarp Nepali";
+  src:
+    url("./fonts/Typewarp-ne.woff2") format("woff2"),
+    url("./fonts/Typewarp-ne.woff") format("woff"),
+    url("./fonts/Typewarp-ne.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Typewarp Japanese";
+  src:
+    url("./fonts/Typewarp-ja.woff2") format("woff2"),
+    url("./fonts/Typewarp-ja.woff") format("woff"),
+    url("./fonts/Typewarp-ja.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Typewarp Korean";
+  src:
+    url("./fonts/Typewarp-ko.woff2") format("woff2"),
+    url("./fonts/Typewarp-ko.woff") format("woff"),
+    url("./fonts/Typewarp-ko.ttf") format("truetype");
+  font-display: swap;
+}
+
+:root {
+  --font-typewarp: "Typewarp Nepali", sans-serif;
+}
+
+.font-typewarp {
+  font-family: var(--font-typewarp);
+}
+
+.font-typewarp-ne {
+  font-family: "Typewarp Nepali", sans-serif;
+}
+
+.font-typewarp-ja {
+  font-family: "Typewarp Japanese", sans-serif;
+}
+
+.font-typewarp-ko {
+  font-family: "Typewarp Korean", sans-serif;
+}

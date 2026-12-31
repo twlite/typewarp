@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <style>
+    :root { color: #282a21; }
+    @media (prefers-color-scheme: dark) {
+      :root { color: #f4efe5; }
+    }
+  </style>
+  <path
+    d="M25 35 H103 M54 19 V83 Q54 105 76 105 H91 M34 57 H82"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="11"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

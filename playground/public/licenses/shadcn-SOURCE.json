@@ -1,0 +1,125 @@
+{
+  "component_family": "shadcn/ui radix-nova",
+  "retrieved": "2026-12-31",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2023 shadcn",
+  "license_source_url": "https://github.com/shadcn-ui/ui/blob/00d00f6a6c64c5854dcfa5be1351d9f00c57383c/LICENSE.md",
+  "license_revision": "00d00f6a6c64c5854dcfa5be1351d9f00c57383c",
+  "license_sha256": "1564074e13439397221ffd522e2e504d56561994a23d371aa5e3ad43e4f5423f",
+  "revision_note": "Registry responses are identified by content hashes. No original Git revision is claimed for generated registry responses.",
+  "files": [
+    {
+      "file": "playground/src/components/ui/badge.tsx",
+      "source_url": "https://ui.shadcn.com/r/styles/radix-nova/badge.json",
+      "revision_kind": "SHA-256 of official published registry JSON",
+      "revision": "4c7eae206938e55350a0d506c7b35b4c20bfe8b0f51ad2883fd75d6d4a956c27",
+      "upstream_content_sha256": "59953420d01d23d172b4e32583426db153ff09226e2d460d53526b9f25282801",
+      "project_content_sha256": "e91623ecdcc62e8ff329d78220d090a3e70f2f38a4edb04eb24b270f229878b1",
+      "modifications": [
+        "Added the upstream MIT copyright and full license to the source header."
+      ],
+      "historical_comparison": "All historical versions match after whitespace, use client, font-heading and cn import normalization."
+    },
+    {
+      "file": "playground/src/components/ui/button.tsx",
+      "source_url": "https://ui.shadcn.com/r/styles/radix-nova/button.json",
+      "revision_kind": "SHA-256 of official published registry JSON",
+      "revision": "c07a8feb7b7ed07ad5279023e45ce23ed7b5b94c7dba3de5c08f30a2aa037de3",
+      "upstream_content_sha256": "08e5f87833c5db8436e89337ebde0f776bcdbf649d3de69fb89be6441ca2e366",
+      "project_content_sha256": "debd061fbf698f9a8f4a6e5e5cf955bee21f6e35980105b7f1c7f8b7ed155ddb",
+      "modifications": [
+        "Added use client directive.",
+        "Added the upstream MIT copyright and full license to the source header."
+      ],
+      "historical_comparison": "All historical versions match after whitespace, use client, font-heading and cn import normalization."
+    },
+    {
+      "file": "playground/src/components/ui/card.tsx",
+      "source_url": "https://ui.shadcn.com/r/styles/radix-nova/card.json",
+      "revision_kind": "SHA-256 of official published registry JSON",
+      "revision": "acf04c936ab6b613ed761067d8c2963508ba0f009f2accf2565aa5c3aeb4c06a",
+      "upstream_content_sha256": "645c3d73e387a99f1492220cc619453b0c7f5454134ee3cd548be7a80f7eccde",
+      "project_content_sha256": "b4eb07693988b601a1d31ca884cc8e3e33ef6e52d7e054e51ee984074a1a2f5e",
+      "modifications": [
+        "Changed cn-font-heading to the project font-heading class.",
+        "Added the upstream MIT copyright and full license to the source header."
+      ],
+      "historical_comparison": "All historical versions match after whitespace, use client, font-heading and cn import normalization."
+    },
+    {
+      "file": "playground/src/components/ui/label.tsx",
+      "source_url": "https://ui.shadcn.com/r/styles/radix-nova/label.json",
+      "revision_kind": "SHA-256 of official published registry JSON",
+      "revision": "043f0ce3b7d12e8fcbf4af6aa58bc341894f0a3862af7bc3861d78ef0283361f",
+      "upstream_content_sha256": "344bde38b8531615dbf8e14af3895517c24d8ef6ce56ddeda7e2e6fe4b5d0c00",
+      "project_content_sha256": "9446f87c057f3825fbc1ad76de2b119bd6d84cd4902f9ac904e87b45bd58861d",
+      "modifications": [
+        "Removed use client directive.",
+        "Added the upstream MIT copyright and full license to the source header."
+      ],
+      "historical_comparison": "All historical versions match after whitespace, use client, font-heading and cn import normalization."
+    },
+    {
+      "file": "playground/src/components/ui/separator.tsx",
+      "source_url": "https://ui.shadcn.com/r/styles/radix-nova/separator.json",
+      "revision_kind": "SHA-256 of official published registry JSON",
+      "revision": "1df209eff67aeefa35ff65002ddf9762044a4202ba217b82d447b2f8b8ffd4f2",
+      "upstream_content_sha256": "b5b5460e5337c2d5f361c1512001615b2e5eacb38c7449a4418bb9ddb47c4bba",
+      "project_content_sha256": "8d1137b9a324a047ad4776dd623e79a94eaf7aa2c19beefbc8075523c65a4cb3",
+      "modifications": [
+        "Removed use client directive.",
+        "Added the upstream MIT copyright and full license to the source header."
+      ],
+      "historical_comparison": "All historical versions match after whitespace, use client, font-heading and cn import normalization."
+    },
+    {
+      "file": "playground/src/components/ui/slider.tsx",
+      "source_url": "https://ui.shadcn.com/r/styles/radix-nova/slider.json",
+      "revision_kind": "SHA-256 of official published registry JSON",
+      "revision": "01bdb9023e9c0986eb473d53183ca8c7e6b9be98b911898736ae1d8ed0f4ee67",
+      "upstream_content_sha256": "c427312448882a4e504d0e8c9367cd309ebedb19c40d64b511b7fa02e62fd370",
+      "project_content_sha256": "ff380bc7477e7b19051b3f95fd4e4b60ae236a53f2ff099998eda82c36821a09",
+      "modifications": [
+        "Removed use client directive.",
+        "Added the upstream MIT copyright and full license to the source header."
+      ],
+      "historical_comparison": "All historical versions match after whitespace, use client, font-heading and cn import normalization."
+    },
+    {
+      "file": "playground/src/components/ui/switch.tsx",
+      "source_url": "https://ui.shadcn.com/r/styles/radix-nova/switch.json",
+      "revision_kind": "SHA-256 of official published registry JSON",
+      "revision": "fee13a8c9978c7af8a87e9a9d72d9e9c033fcd62818a121e8e0f124d72168f24",
+      "upstream_content_sha256": "afd5b6e6b9c2bcd42ee164a39ca18c342b2d7a2dfedd29da3065dc37021090e8",
+      "project_content_sha256": "3a3161dccac6cb80f14dcacd1e89b217efa84de2cc252d6fc49cc2590f30816c",
+      "modifications": [
+        "Added the upstream MIT copyright and full license to the source header."
+      ],
+      "historical_comparison": "All historical versions match after whitespace, use client, font-heading and cn import normalization."
+    },
+    {
+      "file": "playground/src/components/ui/tabs.tsx",
+      "source_url": "https://ui.shadcn.com/r/styles/radix-nova/tabs.json",
+      "revision_kind": "SHA-256 of official published registry JSON",
+      "revision": "b91ac50256d7de55eaee4d443ea35dc19f5977f8d3a221b3fc087fa7278d1edc",
+      "upstream_content_sha256": "b977274550595594055d850a16775c75761765e1cd76b4827e101c2f432762df",
+      "project_content_sha256": "9b4d65ccb64445d1f56599b310a9250b59b8bbb9c1764b7a4ecc4fd482440950",
+      "modifications": [
+        "Added the upstream MIT copyright and full license to the source header."
+      ],
+      "historical_comparison": "All historical versions match after whitespace, use client, font-heading and cn import normalization."
+    },
+    {
+      "file": "playground/src/components/ui/textarea.tsx",
+      "source_url": "https://ui.shadcn.com/r/styles/radix-nova/textarea.json",
+      "revision_kind": "SHA-256 of official published registry JSON",
+      "revision": "940fc16b5a019922c5f3ccf64d765776bf96eb735eeb8685df7b8e1c29ab75ad",
+      "upstream_content_sha256": "82601c91ffc6c727d924162c78d7cb853114bcced4e2eb922a68ca12d4239c0f",
+      "project_content_sha256": "0b2995159ed413727161a3de7106e5d5ea62e921ca7cd96b5968f07892481191",
+      "modifications": [
+        "Added the upstream MIT copyright and full license to the source header."
+      ],
+      "historical_comparison": "All historical versions match after whitespace, use client, font-heading and cn import normalization."
+    }
+  ]
+}

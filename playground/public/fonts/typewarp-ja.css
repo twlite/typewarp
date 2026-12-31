@@ -1,0 +1,13 @@
+@font-face {
+  font-family: "Typewarp Japanese";
+  src:
+    url("./Typewarp-ja.woff2") format("woff2"),
+    url("./Typewarp-ja.woff") format("woff"),
+    url("./Typewarp-ja.ttf") format("truetype");
+  font-display: swap;
+}
+
+.font-typewarp,
+.font-typewarp-ja {
+  font-family: "Typewarp Japanese", sans-serif;
+}

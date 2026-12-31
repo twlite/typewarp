@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Typewarp demo</title>
+  <style>
+    @font-face {
+      font-family: "Typewarp Nepali";
+      src: url("./fonts/Typewarp-ne.woff2") format("woff2"),
+           url("./fonts/Typewarp-ne.ttf") format("truetype");
+      font-display: swap;
+    }
+
+    :root {
+      color-scheme: light;
+      --bg: #f4efe6;
+      --ink: #1d1a16;
+      --muted: #5f584e;
+      --panel: #fffaf3;
+      --line: #d9cfc0;
+      --accent: #8c3b2a;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+      background: var(--bg);
+      color: var(--ink);
+    }
+
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin: 0 0 8px;
+    }
+
+    p, li { line-height: 1.5; }
+
+    .lede { color: var(--muted); margin-top: 0; }
+
+    .panel {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 20px;
+      margin-top: 24px;
+    }
+
+    label {
+      display: block;
+      font-size: 0.9rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    textarea {
+      width: 100%;
+      min-height: 180px;
+      resize: vertical;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 16px;
+      font-family: "Typewarp Nepali", sans-serif;
+      font-size: 32px;
+      line-height: 1.45;
+      background: white;
+      color: var(--ink);
+      font-feature-settings: "ccmp" 1, "liga" 1, "calt" 1;
+    }
+
+    .source {
+      margin: 12px 0 0;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.95rem;
+      white-space: pre-wrap;
+      color: var(--muted);
+    }
+
+    .samples {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    button {
+      border: 1px solid var(--line);
+      background: white;
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 8px 12px;
+      cursor: pointer;
+      font: inherit;
+    }
+
+    button:hover { border-color: var(--accent); color: var(--accent); }
+
+    .note {
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Typewarp</h1>
+    <p class="lede">
+      Type Romanized text. The font draws the target script. The characters in the field stay Latin.
+    </p>
+
+    <section class="panel">
+      <label for="input">Romanized input</label>
+      <textarea id="input" spellcheck="false">bholi bihana 7:30 baje bhetau hai!
+namaste, tapai lai swagat cha.
+aaja 15 gate ho.</textarea>
+      <p class="source" id="source"></p>
+      <div class="samples">
+        <button type="button" data-sample="bholi bihana 7:30 baje bhetau hai!">Example sentence</button>
+        <button type="button" data-sample="namaste, tapai lai swagat cha.">Greeting</button>
+        <button type="button" data-sample="aaja 15 gate, 2082 saal.">Digits</button>
+        <button type="button" data-sample="kasto cha? ma thik chu.">Question</button>
+      </div>
+    </section>
+
+    <p class="note">
+      Transliteration is performed entirely by OpenType lookups in the compiled Typewarp font.
+      JavaScript on this page only updates the sample text and displays the unchanged source string.
+      Copying from the text area copies the Romanized source, not the target script.
+    </p>
+  </main>
+  <script>
+    const input = document.getElementById("input");
+    const source = document.getElementById("source");
+
+    function syncSource() {
+      source.textContent = "Underlying text: " + input.value;
+    }
+
+    input.addEventListener("input", syncSource);
+    document.querySelectorAll("button[data-sample]").forEach((button) => {
+      button.addEventListener("click", () => {
+        input.value = button.dataset.sample;
+        syncSource();
+        input.focus();
+      });
+    });
+    syncSource();
+  </script>
+</body>
+</html>

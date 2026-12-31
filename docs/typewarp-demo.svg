@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<rect width="1000" height="420" rx="18" fill="#f6f1ea"/>
+<g font-family="system-ui, sans-serif" fill="#25211e">
+<text x="40" y="52" font-size="24" font-weight="700">One string. Two ways to render it.</text>
+<text x="40" y="87" font-size="16" fill="#655d55">The stored characters never change.</text>
+<rect x="40" y="116" width="440" height="220" rx="12" fill="#fffaf4" stroke="#d8cfc3"/>
+<rect x="520" y="116" width="440" height="220" rx="12" fill="#fffaf4" stroke="#d8cfc3"/>
+<g font-size="15" font-weight="600" fill="#655d55"><text x="62" y="149">DEFAULT FONT</text><text x="542" y="149">TYPEWARP FONT</text></g>
+<g font-size="24"><text x="62" y="198">mero naam</text><text x="62" y="250">konnichiwa</text><text x="62" y="302">annyeonghaseyo</text></g>
+<g font-size="26"><text x="542" y="198">मेरो नाम</text><text x="542" y="250">こんにちは</text><text x="542" y="302">안녕하세요</text></g>
+<text x="40" y="380" font-size="16" fill="#655d55">Copy either column in a real Typewarp text field: the clipboard contains Romanized text.</text>
+</g></svg>

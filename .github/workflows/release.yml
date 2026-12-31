@@ -1,0 +1,27 @@
+name: Release fonts
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e ".[dev]"
+      - run: python -m pytest
+      - run: |
+          mkdir -p release
+          for pack in ne ja ko; do
+            python -m typewarp compile "packs/$pack" -o "dist/$pack"
+            cp "dist/$pack/"*.ttf "dist/$pack/"*.woff "dist/$pack/"*.woff2 release/
+          done
+          cp fonts/noto/OFL*.txt release/
+          cp THIRD_PARTY_NOTICES.md release/
+      - run: gh release create "$GITHUB_REF_NAME" release/* --verify-tag --generate-notes
+        env:
+          GH_TOKEN: ${{ github.token }}

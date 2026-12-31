@@ -1,0 +1,257 @@
+schema: 2
+id: ja
+name: Japanese
+family_name: Typewarp Japanese
+style_name: Regular
+version: "0.2.0"
+
+fonts:
+  base:
+    - fonts/noto/NotoSansJP-Regular.ttf
+  shaping: fonts/noto/NotoSansJP-Regular.ttf
+
+script:
+  strategy: syllabary
+  harfbuzz_script: Hira
+  harfbuzz_language: ja
+
+romanization:
+  case_fold: true
+  word_boundaries: true
+
+# Hepburn is the baseline. Kunrei-style and other common alternatives are
+# listed as extra roman spellings. Kanji conversion is out of scope.
+syllables:
+  - { roman: [a], value: あ }
+  - { roman: [i], value: い }
+  - { roman: [u], value: う }
+  - { roman: [e], value: え }
+  - { roman: [o], value: お }
+  - { roman: [ka], value: か }
+  - { roman: [ki], value: き }
+  - { roman: [ku], value: く }
+  - { roman: [ke], value: け }
+  - { roman: [ko], value: こ }
+  - { roman: [sa], value: さ }
+  - { roman: [shi, si], value: し }
+  - { roman: [su], value: す }
+  - { roman: [se], value: せ }
+  - { roman: [so], value: そ }
+  - { roman: [ta], value: た }
+  - { roman: [chi, ti], value: ち }
+  - { roman: [tsu, tu], value: つ }
+  - { roman: [te], value: て }
+  - { roman: [to], value: と }
+  - { roman: [na], value: な }
+  - { roman: [ni], value: に }
+  - { roman: [nu], value: ぬ }
+  - { roman: [ne], value: ね }
+  - { roman: ["no"], value: の }
+  - { roman: [ha], value: は }
+  - { roman: [hi], value: ひ }
+  - { roman: [fu, hu], value: ふ }
+  - { roman: [he], value: へ }
+  - { roman: [ho], value: ほ }
+  - { roman: [ma], value: ま }
+  - { roman: [mi], value: み }
+  - { roman: [mu], value: む }
+  - { roman: [me], value: め }
+  - { roman: [mo], value: も }
+  - { roman: [ya], value: や }
+  - { roman: [yu], value: ゆ }
+  - { roman: [yo], value: よ }
+  - { roman: [ra], value: ら }
+  - { roman: [ri], value: り }
+  - { roman: [ru], value: る }
+  - { roman: [re], value: れ }
+  - { roman: [ro], value: ろ }
+  - { roman: [wa], value: わ }
+  - { roman: [wo], value: を }
+  - { roman: [ga], value: が }
+  - { roman: [gi], value: ぎ }
+  - { roman: [gu], value: ぐ }
+  - { roman: [ge], value: げ }
+  - { roman: [go], value: ご }
+  - { roman: [za], value: ざ }
+  - { roman: [ji, zi], value: じ }
+  - { roman: [zu], value: ず }
+  - { roman: [ze], value: ぜ }
+  - { roman: [zo], value: ぞ }
+  - { roman: [da], value: だ }
+  - { roman: [di], value: ぢ }
+  - { roman: [du], value: づ }
+  - { roman: [de], value: で }
+  - { roman: [do], value: ど }
+  - { roman: [ba], value: ば }
+  - { roman: [bi], value: び }
+  - { roman: [bu], value: ぶ }
+  - { roman: [be], value: べ }
+  - { roman: [bo], value: ぼ }
+  - { roman: [pa], value: ぱ }
+  - { roman: [pi], value: ぴ }
+  - { roman: [pu], value: ぷ }
+  - { roman: [pe], value: ぺ }
+  - { roman: [po], value: ぽ }
+  - { roman: [kya], value: きゃ }
+  - { roman: [kyu], value: きゅ }
+  - { roman: [kyo], value: きょ }
+  - { roman: [sha, sya], value: しゃ }
+  - { roman: [shu, syu], value: しゅ }
+  - { roman: [sho, syo], value: しょ }
+  - { roman: [cha, tya, cya], value: ちゃ }
+  - { roman: [chu, tyu, cyu], value: ちゅ }
+  - { roman: [cho, tyo, cyo], value: ちょ }
+  - { roman: [nya], value: にゃ }
+  - { roman: [nyu], value: にゅ }
+  - { roman: [nyo], value: にょ }
+  - { roman: [hya], value: ひゃ }
+  - { roman: [hyu], value: ひゅ }
+  - { roman: [hyo], value: ひょ }
+  - { roman: [mya], value: みゃ }
+  - { roman: [myu], value: みゅ }
+  - { roman: [myo], value: みょ }
+  - { roman: [rya], value: りゃ }
+  - { roman: [ryu], value: りゅ }
+  - { roman: [ryo], value: りょ }
+  - { roman: [gya], value: ぎゃ }
+  - { roman: [gyu], value: ぎゅ }
+  - { roman: [gyo], value: ぎょ }
+  - { roman: [ja, jya, zya], value: じゃ }
+  - { roman: [ju, jyu, zyu], value: じゅ }
+  - { roman: [jo, jyo, zyo], value: じょ }
+  - { roman: [bya], value: びゃ }
+  - { roman: [byu], value: びゅ }
+  - { roman: [byo], value: びょ }
+  - { roman: [pya], value: ぴゃ }
+  - { roman: [pyu], value: ぴゅ }
+  - { roman: [pyo], value: ぴょ }
+  - { roman: [dya], value: ぢゃ }
+  - { roman: [dyu], value: ぢゅ }
+  - { roman: [dyo], value: ぢょ }
+  - { roman: [xa, la], value: ぁ }
+  - { roman: [xi, li], value: ぃ }
+  - { roman: [xu, lu], value: ぅ }
+  - { roman: [xe, le], value: ぇ }
+  - { roman: [xo, lo], value: ぉ }
+  - { roman: [xya], value: ゃ }
+  - { roman: [xyu], value: ゅ }
+  - { roman: [xyo], value: ょ }
+  - { roman: [xtsu, ltsu, xtu], value: っ }
+  - { roman: [xwa], value: ゎ }
+
+gemination:
+  marker: "っ"
+  doubles: [k, s, t, c, p, g, z, d, b, j, h, f]
+  sequences:
+    - { roman: tch, rest: ch }
+
+# Syllabic n/m. `y` is handled separately so `nya` stays にゃ while a later
+# `n` before `y` becomes ん, as in kinyou → きんよう.
+codas:
+  - roman: [n]
+    value: ん
+    before: bcdfghjklmnpqrstvwxyz
+    y_requires_preceding_mora: true
+  - roman: [m]
+    value: ん
+    before: bmp
+    y_requires_preceding_mora: true
+
+punctuation:
+  ".":
+    value: "。"
+    preserve_inside_tokens: true
+  ",":
+    value: "、"
+    preserve_inside_tokens: true
+
+dictionary:
+  konnichiwa: こんにちは
+  konbanwa: こんばんは
+  nihon: にほん
+  nippon: にっぽん
+  toukyou: とうきょう
+  tokyo: とうきょう
+  kyou: きょう
+  gakkou: がっこう
+  sensei: せんせい
+  arigatou: ありがとう
+  arigato: ありがとう
+  ohayou: おはよう
+  ohayo: おはよう
+  sayounara: さようなら
+  sayonara: さようなら
+  sumimasen: すみません
+  gomen: ごめん
+  hai: はい
+  iie: いいえ
+  onegaishimasu: おねがいします
+  kudasai: ください
+  desu: です
+  masu: ます
+  watashi: わたし
+  anata: あなた
+  nihongo: にほんご
+  hiragana: ひらがな
+  katakana: かたかな
+  kanji: かんじ
+  sakura: さくら
+  sushi: すし
+  matcha: まっちゃ
+  ramen: らーめん
+  karaoke: からおけ
+  samurai: さむらい
+  shinkansen: しんかんせん
+  densha: でんしゃ
+  eki: えき
+  mizu: みず
+  ocha: おちゃ
+  gohan: ごはん
+  tomodachi: ともだち
+  kazoku: かぞく
+  namae: なまえ
+  jikan: じかん
+  kyouiku: きょういく
+  daigaku: だいがく
+  hon: ほん
+  yomu: よむ
+  kaku: かく
+  iku: いく
+  kuru: くる
+  taberu: たべる
+  nomu: のむ
+  miru: みる
+  kiku: きく
+  hanasu: はなす
+  wakaru: わかる
+  dekiru: できる
+  iru: いる
+  aru: ある
+  nai: ない
+  ii: いい
+  yoi: よい
+  ookii: おおきい
+  chiisai: ちいさい
+  atarashii: あたらしい
+  furui: ふるい
+  takai: たかい
+  yasui: やすい
+  hayai: はやい
+  osoi: おそい
+  kirei: きれい
+  genki: げんき
+  daijoubu: だいじょうぶ
+  daijobu: だいじょうぶ
+  chotto: ちょっと
+  mou: もう
+  mada: まだ
+  mata: また
+  koko: ここ
+  soko: そこ
+  asoko: あそこ
+  doko: どこ
+  kore: これ
+  sore: それ
+  are: あれ
+  dore: どれ
+  ima: いま

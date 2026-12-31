@@ -1,0 +1,26 @@
+{
+  "package": "@fontsource-variable/geist",
+  "version": "6.0.1",
+  "source_url": "https://registry.npmjs.org/@fontsource-variable%2Fgeist/6.0.1",
+  "tarball": "https://registry.npmjs.org/@fontsource-variable/geist/-/geist-6.0.1.tgz",
+  "integrity": "sha512-4/ativG71vj54y7bqfHT6PvSzTmKAIQSg8h9ESi0PeSIdCzwrlrcGW/H9P3yE9UkJ3V1ef6U5XSqrZyKzYzgYw==",
+  "license": "OFL-1.1",
+  "copyright": "Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)",
+  "modifications": "Font files unchanged. Fontsource supplies subsets and CSS. Typewarp removes trailing whitespace from the redistributed license text without changing its terms.",
+  "license_sha256": "f12f59163d92084b0473315ae4566cde0c1233d940ae464f5225a69c347cc691",
+  "files": {
+    "files/geist-cyrillic-ext-wght-italic.woff2": "e6e82b7932217cc199de95094de8a6ebdcc854c149e2df4a72235344da590b5e",
+    "files/geist-cyrillic-ext-wght-normal.woff2": "77865a5fc48b0f981ca4ed0922347ec8359aed468b46b7dfd4193d1122ecde8f",
+    "files/geist-cyrillic-wght-italic.woff2": "55e18323e250ae8d931388574da5a83319525e78e9f885744368588eeedcf641",
+    "files/geist-cyrillic-wght-normal.woff2": "416621f018fa2d1d00e069b062295736f3b86d25daca98b57adcb0da93178513",
+    "files/geist-extra-wght-italic.woff2": "9ea052c8c5df882de70ceaed5e1697b8a5153bbb3aba6c5eee1e87e576a9b9d0",
+    "files/geist-extra-wght-normal.woff2": "53c687779ded7ddfaf030a62787fe10977b4db4e0b57e6782afade6db1b1903f",
+    "files/geist-latin-ext-wght-italic.woff2": "ef3d304fa782303b1c4143b7fd092a79d3ebc72676c9022a88bc0bb67a83e1a2",
+    "files/geist-latin-ext-wght-normal.woff2": "e97e0db85896722435b3691a5947a0f8e9699b103a1c62fd007d8b991f7dcb89",
+    "files/geist-latin-wght-italic.woff2": "108f2ab2dfee80b76afa8181ed1279059cd6bf77b5a71e8dd89dd7afb3c7d31e",
+    "files/geist-latin-wght-normal.woff2": "3e202996e48d06daec2a1e70414902897107df770d6330c4c599190fa3fa9831",
+    "files/geist-vietnamese-wght-italic.woff2": "8a0a4400a9d1243ddd254ed39636ef4f8add018477a4ea3072172f8cfdddb76f",
+    "files/geist-vietnamese-wght-normal.woff2": "eec73acffa8d3d46e06012dedc6d2972da2b65283033932cfa689a57975e85c2"
+  },
+  "upstream_license_sha256": "6a873c900f584109b13ae0aaf81d6e3cf0a68751a216b03f7b6c68d547057bb4"
+}

@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "typewarp"
+version = "0.1.0"
+description = "Experimental OpenType compiler that transliterates Romanized text through native glyph substitutions."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "Twilight" }]
+dependencies = [
+  "fonttools>=4.50",
+  "uharfbuzz>=0.39",
+  "brotli>=1.1",
+  "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pillow>=10.0"]
+visual = ["pynapil>=0.1.0", "pillow>=10.0", "pytest>=8.0"]
+
+[project.scripts]
+typewarp = "typewarp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"

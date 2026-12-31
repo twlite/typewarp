@@ -1,0 +1,13 @@
+@font-face {
+  font-family: "Typewarp Nepali";
+  src:
+    url("./Typewarp-ne.woff2") format("woff2"),
+    url("./Typewarp-ne.woff") format("woff"),
+    url("./Typewarp-ne.ttf") format("truetype");
+  font-display: swap;
+}
+
+.font-typewarp,
+.font-typewarp-ne {
+  font-family: "Typewarp Nepali", sans-serif;
+}

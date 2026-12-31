@@ -1,0 +1,14 @@
+{
+  "name": "typewarp",
+  "private": true,
+  "description": "Typewarp monorepo: optional canvas addon for pynapil visual tools, plus the React playground.",
+  "packageManager": "pnpm@12.16.1",
+  "scripts": {
+    "dev": "pnpm --filter @typewarp/playground dev",
+    "build": "pnpm --filter @typewarp/playground build",
+    "preview": "pnpm --filter @typewarp/playground preview"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1"
+  }
+}

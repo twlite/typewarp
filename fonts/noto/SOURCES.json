@@ -1,0 +1,60 @@
+[
+  {
+    "file": "NotoSans-Regular.ttf",
+    "version": "2.015",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
+    "revision": "38b15c279c512f05d3afd06a3ff01dc171ac0d6b",
+    "source_url": "https://github.com/notofonts/notofonts.github.io/blob/38b15c279c512f05d3afd06a3ff01dc171ac0d6b/fonts/NotoSans/hinted/ttf/NotoSans-Regular.ttf",
+    "license_file": "OFL-Latin.txt",
+    "license_revision": "2c06cdbe75ce8e1666e67d4cde87fc84c8b22ff3",
+    "license_source_url": "https://github.com/notofonts/latin-greek-cyrillic/blob/2c06cdbe75ce8e1666e67d4cde87fc84c8b22ff3/OFL.txt",
+    "sha256": "478c558ea716033cd60c03438f628dfa75694dcf6b5f6d505a2f05fd2b4f3823",
+    "license_sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a",
+    "modifications": "Unmodified; byte-for-byte upstream match."
+  },
+  {
+    "file": "NotoSansDevanagari-Regular.ttf",
+    "version": "2.007",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/devanagari)",
+    "revision": "38b15c279c512f05d3afd06a3ff01dc171ac0d6b",
+    "source_url": "https://github.com/notofonts/notofonts.github.io/blob/38b15c279c512f05d3afd06a3ff01dc171ac0d6b/fonts/NotoSansDevanagari/hinted/ttf/NotoSansDevanagari-Regular.ttf",
+    "license_file": "OFL.txt",
+    "license_revision": "7810f785f3e530048852cd14c226e8b3d3b4654f",
+    "license_source_url": "https://github.com/notofonts/devanagari/blob/7810f785f3e530048852cd14c226e8b3d3b4654f/OFL.txt",
+    "sha256": "4e3c66638958c3e2ab5d37f47a8deb89fffeb7be9985c665a519bbc7ba762313",
+    "license_sha256": "a216f6f8d85c7228093e0ee5e258d9d377e6671f68acb4db1930b29583d0f331",
+    "modifications": "Unmodified; byte-for-byte upstream match."
+  },
+  {
+    "file": "NotoSansJP-Regular.ttf",
+    "version": "2.004-H2",
+    "license": "OFL-1.1",
+    "copyright": "(c) 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+    "revision": "d50d12f162efc7bde4ce60f64b03949c56c9f317",
+    "source_url": "https://github.com/google/fonts/blob/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/notosansjp/NotoSansJP[wght].ttf",
+    "license_file": "OFL-JP.txt",
+    "license_revision": "d50d12f162efc7bde4ce60f64b03949c56c9f317",
+    "license_source_url": "https://github.com/google/fonts/blob/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/notosansjp/OFL.txt",
+    "sha256": "03af6e255da3c376d1fb4d1a6e31b51f74ba2b95cf4c70cc263a0583e2b41af6",
+    "license_sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+    "modifications": "Static wght=400 instance. Reproduced with fontTools 4.69.1. After serialization all tables match except head.modified and head.checkSumAdjustment. The inherited Thin names remain in the input; the compiler replaces output family and style names.",
+    "source_sha256": "c2f3b4d463500a2ddcd3849cded1fceeb9fd6d1c32e6cbecd568453ba50fc68f"
+  },
+  {
+    "file": "NotoSansKR-Regular.ttf",
+    "version": "2.004-H2",
+    "license": "OFL-1.1",
+    "copyright": "(c) 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+    "revision": "d50d12f162efc7bde4ce60f64b03949c56c9f317",
+    "source_url": "https://github.com/google/fonts/blob/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/notosanskr/NotoSansKR[wght].ttf",
+    "license_file": "OFL-KR.txt",
+    "license_revision": "d50d12f162efc7bde4ce60f64b03949c56c9f317",
+    "license_source_url": "https://github.com/google/fonts/blob/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/notosanskr/OFL.txt",
+    "sha256": "bfce5f540319890c4fdf7a1fc04aae51bb51a7b0eca09699769698887c514083",
+    "license_sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+    "modifications": "Static wght=400 instance. Reproduced with fontTools 4.69.1. After serialization all tables match except head.modified and head.checkSumAdjustment. The inherited Thin names remain in the input; the compiler replaces output family and style names.",
+    "source_sha256": "194018e6b2b293a7964f037b25c0249ce1418bc9ab3c971060a03aa57861e252"
+  }
+]

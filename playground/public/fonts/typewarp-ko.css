@@ -1,0 +1,13 @@
+@font-face {
+  font-family: "Typewarp Korean";
+  src:
+    url("./Typewarp-ko.woff2") format("woff2"),
+    url("./Typewarp-ko.woff") format("woff"),
+    url("./Typewarp-ko.ttf") format("truetype");
+  font-display: swap;
+}
+
+.font-typewarp,
+.font-typewarp-ko {
+  font-family: "Typewarp Korean", sans-serif;
+}

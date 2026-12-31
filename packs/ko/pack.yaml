@@ -1,0 +1,265 @@
+schema: 2
+id: ko
+name: Korean
+family_name: Typewarp Korean
+style_name: Regular
+version: "0.2.0"
+
+fonts:
+  base:
+    - fonts/noto/NotoSansKR-Regular.ttf
+  shaping: fonts/noto/NotoSansKR-Regular.ttf
+
+script:
+  strategy: hangul
+  harfbuzz_script: Hang
+  harfbuzz_language: ko
+  silent_initial_index: 11
+
+romanization:
+  case_fold: true
+  word_boundaries: true
+
+# Revised Romanization jamo tables. The compiler composes every valid
+# initial + medial + optional final syllable. `l` is accepted as an initial
+# alias for `r` because informal input often writes it that way.
+initials:
+  - { roman: [g], index: 0, value: ㄱ }
+  - { roman: [kk], index: 1, value: ㄲ }
+  - { roman: [n], index: 2, value: ㄴ }
+  - { roman: [d], index: 3, value: ㄷ }
+  - { roman: [tt], index: 4, value: ㄸ }
+  - { roman: [r, l], index: 5, value: ㄹ }
+  - { roman: [m], index: 6, value: ㅁ }
+  - { roman: [b], index: 7, value: ㅂ }
+  - { roman: [pp], index: 8, value: ㅃ }
+  - { roman: [s], index: 9, value: ㅅ }
+  - { roman: [ss], index: 10, value: ㅆ }
+  - { roman: [j], index: 12, value: ㅈ }
+  - { roman: [jj], index: 13, value: ㅉ }
+  - { roman: [ch], index: 14, value: ㅊ }
+  - { roman: [k], index: 15, value: ㅋ }
+  - { roman: [t], index: 16, value: ㅌ }
+  - { roman: [p], index: 17, value: ㅍ }
+  - { roman: [h], index: 18, value: ㅎ }
+
+medials:
+  - { roman: [a], index: 0, value: ㅏ }
+  - { roman: [ae], index: 1, value: ㅐ }
+  - { roman: [ya], index: 2, value: ㅑ }
+  - { roman: [yae], index: 3, value: ㅒ }
+  - { roman: [eo], index: 4, value: ㅓ }
+  - { roman: [e], index: 5, value: ㅔ }
+  - { roman: [yeo], index: 6, value: ㅕ }
+  - { roman: [ye], index: 7, value: ㅖ }
+  - { roman: [o], index: 8, value: ㅗ }
+  - { roman: [wa], index: 9, value: ㅘ }
+  - { roman: [wae], index: 10, value: ㅙ }
+  - { roman: [oe], index: 11, value: ㅚ }
+  - { roman: [yo], index: 12, value: ㅛ }
+  - { roman: [u], index: 13, value: ㅜ }
+  - { roman: [wo], index: 14, value: ㅝ }
+  - { roman: [we], index: 15, value: ㅞ }
+  - { roman: [wi], index: 16, value: ㅟ }
+  - { roman: [yu], index: 17, value: ㅠ }
+  - { roman: [eu], index: 18, value: ㅡ }
+  - { roman: [ui], index: 19, value: ㅢ }
+  - { roman: [i], index: 20, value: ㅣ }
+
+finals:
+  - { roman: [k], index: 1, value: ㄱ }
+  - { roman: [kk], index: 2, value: ㄲ }
+  - { roman: [ks], index: 3, value: ㄳ }
+  - { roman: [n], index: 4, value: ㄴ }
+  - { roman: [nj], index: 5, value: ㄵ }
+  - { roman: [nh], index: 6, value: ㄶ }
+  - { roman: [t], index: 7, value: ㄷ }
+  - { roman: [l], index: 8, value: ㄹ }
+  - { roman: [lk], index: 9, value: ㄺ }
+  - { roman: [lm], index: 10, value: ㄻ }
+  - { roman: [lb], index: 11, value: ㄼ }
+  - { roman: [ls], index: 12, value: ㄽ }
+  - { roman: [lt], index: 13, value: ㄾ }
+  - { roman: [lp], index: 14, value: ㄿ }
+  - { roman: [lh], index: 15, value: ㅀ }
+  - { roman: [m], index: 16, value: ㅁ }
+  - { roman: [p], index: 17, value: ㅂ }
+  - { roman: [ps], index: 18, value: ㅄ }
+  - { roman: [s], index: 19, value: ㅅ }
+  - { roman: [ss], index: 20, value: ㅆ }
+  - { roman: [ng], index: 21, value: ㅇ }
+  - { roman: [j], index: 22, value: ㅈ }
+  - { roman: [ch], index: 23, value: ㅊ }
+  - { roman: [kh], index: 24, value: ㅋ }
+  - { roman: [th], index: 25, value: ㅌ }
+  - { roman: [ph], index: 26, value: ㅍ }
+  - { roman: [h], index: 27, value: ㅎ }
+
+# Whole-word overrides for Revised Romanization collapses and CVC+vowel
+# boundaries that the phonetic rule cannot recover, such as gugeo → 국어.
+dictionary:
+  hangugeo: 한국어
+  hanguk: 한국
+  hangul: 한글
+  gugeo: 국어
+  ilboneo: 일본어
+  jungeogeo: 중국어
+  jungeo: 중어
+  yeongeo: 영어
+  oegugeo: 외국어
+  annyeong: 안녕
+  annyeonghaseyo: 안녕하세요
+  annyeonghashimnikka: 안녕하십니까
+  gamsahamnida: 감사합니다
+  kamsahamnida: 감사합니다
+  gomapseumnida: 고맙습니다
+  joesonghamnida: 죄송합니다
+  mianhamnida: 미안합니다
+  gwaenchanayo: 괜찮아요
+  saranghae: 사랑해
+  sarang: 사랑
+  seoul: 서울
+  busan: 부산
+  incheon: 인천
+  daegu: 대구
+  daejeon: 대전
+  gwangju: 광주
+  jeju: 제주
+  hangukmal: 한국말
+  eomeoni: 어머니
+  abeoji: 아버지
+  hyeong: 형
+  nuna: 누나
+  oppa: 오빠
+  eonni: 언니
+  chingu: 친구
+  seonsaengnim: 선생님
+  hakgyo: 학교
+  daehakgyo: 대학교
+  haksaeng: 학생
+  mianhae: 미안해
+  ne: 네
+  ye: 예
+  aniyo: 아니요
+  ani: 아니
+  eodi: 어디
+  eotteoke: 어떻게
+  mueot: 무엇
+  mwo: 뭐
+  wae: 왜
+  eonje: 언제
+  nugu: 누구
+  igeot: 이것
+  geugeot: 그것
+  jeogeot: 저것
+  yeogi: 여기
+  geogi: 거기
+  jeogi: 저기
+  oneul: 오늘
+  eoje: 어제
+  naeil: 내일
+  jigeum: 지금
+  sigan: 시간
+  bap: 밥
+  mul: 물
+  cha: 차
+  keopi: 커피
+  kimchi: 김치
+  bibimbap: 비빔밥
+  bulgogi: 불고기
+  tteokbokki: 떡볶이
+  soju: 소주
+  maekju: 맥주
+  jihacheol: 지하철
+  beoseu: 버스
+  taeksi: 택시
+  bihaenggi: 비행기
+  yeok: 역
+  jip: 집
+  hoesa: 회사
+  il: 일
+  don: 돈
+  chaek: 책
+  ireum: 이름
+  nai: 나이
+  nara: 나라
+  saram: 사람
+  namja: 남자
+  yeoja: 여자
+  ai: 아이
+  gajok: 가족
+  eomma: 엄마
+  appa: 아빠
+  harabeoji: 할아버지
+  halmeoni: 할머니
+  masisseoyo: 맛있어요
+  maseopseoyo: 맛없어요
+  baegopa: 배고파
+  pigonhae: 피곤해
+  haengbok: 행복
+  saranghamnida: 사랑합니다
+  chukhahamnida: 축하합니다
+  saengil: 생일
+  bangapseumnida: 반갑습니다
+  bangawoyo: 반가워요
+  jalbutakdeurimnida: 잘부탁드립니다
+  jalmeogeosseumnida: 잘 먹었습니다
+  oeguk: 외국
+  miguk: 미국
+  yeongguk: 영국
+  jungguk: 중국
+  ilbon: 일본
+  dokil: 독일
+  peurangseu: 프랑스
+  hankuk: 한국
+  hangugin: 한국인
+  uri: 우리
+  naneun: 나는
+  jeoneun: 저는
+  dangsin: 당신
+  hana: 하나
+  dul: 둘
+  set: 셋
+  net: 넷
+  daseot: 다섯
+  yeoseot: 여섯
+  ilgop: 일곱
+  yeodeol: 여덟
+  ahop: 아홉
+  yeol: 열
+  baek: 백
+  cheon: 천
+  man: 만
+  eopseo: 없어
+  eopseoyo: 없어요
+  isseoyo: 있어요
+  isseo: 있어
+  itda: 있다
+  eopda: 없다
+  hada: 하다
+  haeyo: 해요
+  hamnida: 합니다
+  meogeoyo: 먹어요
+  gongbu: 공부
+  johayo: 좋아요
+  joayo: 좋아요
+  silheoyo: 싫어요
+  nalssi: 날씨
+  jal: 잘
+  jom: 좀
+  jeongmal: 정말
+  aju: 아주
+  neomu: 너무
+  kkok: 꼭
+  dasi: 다시
+  tto: 또
+  geurigo: 그리고
+  hajiman: 하지만
+  geuraeseo: 그래서
+  geureomyeon: 그러면
+  waenyahamyeon: 왜냐하면
+  ot: 옷
+  it: 있
+  gat: 같
+  os: 옷
+  iss: 있

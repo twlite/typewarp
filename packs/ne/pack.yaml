@@ -1,0 +1,587 @@
+schema: 2
+id: ne
+name: Nepali
+family_name: Typewarp Nepali
+style_name: Regular
+version: "0.2.0"
+
+fonts:
+  base:
+    - fonts/noto/NotoSansDevanagari-Regular.ttf
+    - fonts/noto/NotoSans-Regular.ttf
+  shaping: fonts/noto/NotoSansDevanagari-Regular.ttf
+
+script:
+  strategy: abugida
+  harfbuzz_script: Deva
+  harfbuzz_language: ne
+  virama: "\u094D"
+  generate_clusters: true
+  generate_cluster_vowels: true
+  omit_final_inherent_vowel: true
+
+romanization:
+  normalization:
+    - { source: vh, target: bh }
+    # Productive anusvara before श, घ, and ग + vowel. Replacing vowel + n
+    # with a vowel-with-anusvara alias lets compile-time shaping position
+    # the mark on the preceding syllable instead of leaving it standalone.
+    - { source: an, target: Q, left: "[bcdfghjklmnpqrstvwxyz]", right: sh }
+    - { source: an, target: Q, left: "[bcdfghjklmnpqrstvwxyz]", right: gh }
+    - { source: an, target: Q, left: "[bcdfghjklmnpqrstvwxyz]", right: "g[aeiou]" }
+    - { source: an, target: Q, right: sh, word_start: true }
+    - { source: an, target: Q, right: gh, word_start: true }
+    - { source: an, target: Q, right: "g[aeiou]", word_start: true }
+    - { source: in, target: W, left: "[bcdfghjklmnpqrstvwxyz]", right: sh }
+    - { source: in, target: W, left: "[bcdfghjklmnpqrstvwxyz]", right: gh }
+    - { source: in, target: W, left: "[bcdfghjklmnpqrstvwxyz]", right: "g[aeiou]" }
+    - { source: in, target: W, right: sh, word_start: true }
+    - { source: in, target: W, right: gh, word_start: true }
+    - { source: in, target: W, right: "g[aeiou]", word_start: true }
+    - { source: a, target: A, right: "un[aeiumn]" }
+    - { source: a, target: A, left: "[abcdefgijklmnopqrstuvwxyz]", right: e }
+    - { source: a, target: A, right: ie }
+    - { source: a, target: A, right: id }
+    - { source: a, target: A, right: o }
+    - { source: i, target: I, left: "[rlndsmgjykvbpfqwz]", word_end: true }
+  case_fold: true
+  word_boundaries: true
+
+# Informal Romanized Nepali. Uppercase letters in phonetic tokens are
+# case-sensitive: T, Th, D, Dh, N and Sh select the retroflex series and ष.
+# Lowercase `th`, `dh`, `sh` keep their dental and श values.
+# `ri` is not a vowel unit: informal Nepali uses it for रि, not ऋ.
+consonants:
+  - { roman: [chh], value: छ }
+  - { roman: [ch], value: च }
+  - { roman: [kh], value: ख }
+  - { roman: [gh], value: घ }
+  - { roman: [ng], value: ङ }
+  - { roman: [ny], value: ञ }
+  - { roman: [jh], value: झ }
+  - { roman: [th], value: थ }
+  - { roman: [dh], value: ध }
+  - { roman: [T], value: ट }
+  - { roman: [Th], value: ठ }
+  - { roman: [D], value: ड }
+  - { roman: [Dh], value: ढ }
+  - { roman: [N], value: ण }
+  - { roman: [ph], value: फ }
+  - { roman: [bh], value: भ }
+  - { roman: [sh], value: श }
+  - { roman: [Sh], value: ष }
+  - { roman: [k], value: क }
+  - { roman: [q], value: क }
+  - { roman: [g], value: ग }
+  - { roman: [c], value: च }
+  - { roman: [j], value: ज }
+  - { roman: [z], value: ज }
+  - { roman: [x], value: छ }
+  - { roman: [t], value: त }
+  - { roman: [d], value: द }
+  - { roman: [n], value: न }
+  - { roman: [p], value: प }
+  - { roman: [f], value: फ }
+  - { roman: [b], value: ब }
+  - { roman: [m], value: म }
+  - { roman: [y], value: य }
+  - { roman: [r], value: र }
+  - { roman: [l], value: ल }
+  - { roman: [v, w], value: व }
+  - { roman: [s], value: स }
+  - { roman: [h], value: ह }
+
+vowels:
+  - { roman: [aa, A], independent: आ, dependent: "ा" }
+  - { roman: [ai], independent: ऐ, dependent: "ै" }
+  - { roman: [au], independent: औ, dependent: "ौ" }
+  - { roman: [ee, ii, I], independent: ई, dependent: "ी" }
+  - { roman: [oo, uu], independent: ऊ, dependent: "ू" }
+  - { roman: [Q], independent: "अं", dependent: "ं" }
+  - { roman: [W], independent: "इं", dependent: "िं" }
+  - { roman: [a], independent: अ, dependent: "" }
+  - { roman: [i], independent: इ, dependent: "ि" }
+  - { roman: [u], independent: उ, dependent: "ु" }
+  - { roman: [e], independent: ए, dependent: "े" }
+  - { roman: [o], independent: ओ, dependent: "ो" }
+
+clusters:
+  - { roman: [ksh], value: क्ष }
+  - { roman: [gy, jn], value: ज्ञ }
+  - { roman: [tr], value: त्र }
+  - { roman: [shr], value: श्र }
+  - { roman: [str], value: स्त्र }
+  - { roman: [dyn], value: द्य }
+
+signs: []
+
+# Sentence punctuation only. Periods inside decimals, URLs, and emails stay `.`.
+punctuation:
+  "..":
+    value: "॥"
+    preserve_inside_tokens: true
+  ".":
+    value: "।"
+    preserve_inside_tokens: true
+
+# Western digits render as Nepali digits. Pre-shaping uses the Nepali
+# language tag so localized forms such as ५ and ८ are selected.
+digits:
+  "0": "०"
+  "1": "१"
+  "2": "२"
+  "3": "३"
+  "4": "४"
+  "5": "५"
+  "6": "६"
+  "7": "७"
+  "8": "८"
+  "9": "९"
+
+dictionary_sources:
+  - dictionary.generated.yaml
+
+nominal_suffixes:
+  stems:
+    ghar: घर
+    sathi: साथी
+    kitab: किताब
+    desh: देश
+    nepal: नेपाल
+    manche: मान्छे
+    manchhe: मान्छे
+    kaam: काम
+    kam: काम
+    aama: आमा
+    buwa: बुवा
+    buba: बुबा
+    dai: दाइ
+    didi: दिदी
+    bhai: भाइ
+    bahini: बहिनी
+    chhora: छोरा
+    chhori: छोरी
+    school: स्कुल
+    pustak: पुस्तक
+    pasal: पसल
+    gaun: गाउँ
+    sahar: सहर
+    kotha: कोठा
+    office: अफिस
+  suffixes:
+    lai: लाई
+    ma: मा
+    bata: बाट
+    ko: को
+    ki: की
+    ka: का
+    sanga: सँग
+    sangai: सँगै
+    tira: तिर
+    samma: सम्म
+    le: ले
+    haru: हरू
+    harulai: हरूलाई
+    haruko: हरूको
+    haruki: हरूकी
+    haruka: हरूका
+    haruma: हरूमा
+    harubata: हरूबाट
+    harule: हरूले
+    harusanga: हरूसँग
+    harusangai: हरूसँगै
+    harutira: हरूतिर
+    harusamma: हरूसम्म
+  # Productive endings attach to undeclared stems after length and stem-shape
+  # checks. Known stems above still use their curated native spelling.
+  productive:
+    lai: { min_stem_length: 3 }
+    le: { min_stem_length: 3 }
+    ma: { min_stem_length: 3 }
+    bata: { min_stem_length: 3 }
+    ko: { min_stem_length: 3 }
+    ki: { min_stem_length: 3 }
+    ka: { min_stem_length: 3 }
+    sanga: { min_stem_length: 3 }
+    sangai: { min_stem_length: 3 }
+    tira: { min_stem_length: 3 }
+    samma: { min_stem_length: 3 }
+    haru: { min_stem_length: 3 }
+    harulai: { min_stem_length: 3 }
+    haruko: { min_stem_length: 3 }
+    haruki: { min_stem_length: 3 }
+    haruka: { min_stem_length: 3 }
+    haruma: { min_stem_length: 3 }
+    harubata: { min_stem_length: 3 }
+    harule: { min_stem_length: 3 }
+    harusanga: { min_stem_length: 3 }
+    harusangai: { min_stem_length: 3 }
+    harutira: { min_stem_length: 3 }
+    harusamma: { min_stem_length: 3 }
+
+dictionary:
+  # Here n marks vowel nasalization (आँ), rather than the consonant न्.
+  aansu: आँसु
+  # Common nominal suffixes and conservative spelling variants.
+  vhagawati: भगवती
+  vhandar: भण्डार
+  vharateli: भारतेली
+  vharati: भारती
+  vhariya: भरिया
+  vhashi: भाषी
+  vhashika: भाषिका
+  vhattacharya: भट्टाचार्य
+  vhauju: भाउजू
+  vhawani: भवानी
+  vhawuk: भावुक
+  vhiksha: भिक्षा
+  vhimsen: भीमसेन
+  vhinnata: भिन्नता
+  vhir: भीर
+  vhishan: भीषण
+  vhul: भूल
+  xarlanga: छर्लङ्ग
+  xatra: छात्र
+  xutkara: छुटकारा
+  vhayepachi: भएपछि
+  vhayera: भएर
+  vhanxu: भन्छु
+  vhanxa: भन्छ
+  vhasha: भाषा
+  vhetau: भेटौँ
+  vhetaun: भेटौँ
+  # Conversational spellings and common inflected forms.
+  vayena: भएन
+  vhayena: भएन
+  bhayena: भएन
+  vayepachi: भएपछि
+  bhayepachi: भएपछि
+  bhayera: भएर
+  vayera: भएर
+  vanchu: भन्छु
+  vhanchu: भन्छु
+  vanxu: भन्छु
+  bhanxu: भन्छु
+  vancha: भन्छ
+  vanxa: भन्छ
+  bhanxa: भन्छ
+  vannu: भन्नु
+  vhannu: भन्नु
+  vanda: भन्दा
+  vhanda: भन्दा
+  bhanda: भन्दा
+  xan: छन्
+  chhan: छन्
+  hunna: हुन्न
+  hudaina: हुँदैन
+  hundaina: हुँदैन
+  hunuhuncha: हुनुहुन्छ
+  hunuhunxa: हुनुहुन्छ
+  garchu: गर्छु
+  garna: गर्न
+  gardai: गर्दै
+  gardaina: गर्दैन
+  gareko: गरेको
+  parxa: पर्छ
+  parcha: पर्छ
+  pardaina: पर्दैन
+  sakxu: सक्छु
+  sakchhu: सक्छु
+  sakxa: सक्छ
+  sakcha: सक्छ
+  jancha: जान्छ
+  janxa: जान्छ
+  janchu: जान्छु
+  aauxa: आउँछ
+  aaucha: आउँछ
+  aauxu: आउँछु
+  aauchu: आउँछु
+  aayeko: आएको
+  aayo: आयो
+  gayo: गयो
+  gayeko: गएको
+  gaeko: गएको
+  khayo: खायो
+  khayeko: खाएको
+  khanchu: खान्छु
+  khanxu: खान्छु
+  timlai: तिमीलाई
+  timilai: तिमीलाई
+  malai: मलाई
+  mlai: मलाई
+  hamilai: हामीलाई
+  tapailai: तपाईंलाई
+  hajurlai: हजुरलाई
+  uslai: उसलाई
+  teslai: त्यसलाई
+  yeslai: यसलाई
+  kaslai: कसलाई
+  kasko: कसको
+  kaha: कहाँ
+  kahan: कहाँ
+  kata: कता
+  kati: कति
+  kahile: कहिले
+  kaile: कहिले
+  kahiley: कहिले
+  sanchaii: सन्चै
+  sanchho: सन्चो
+  sanco: सन्चो
+  thaha: थाहा
+  bujhe: बुझेँ
+  bujhena: बुझेन
+  bujhyo: बुझ्यो
+  bujhna: बुझ्न
+  herna: हेर्न
+  herxu: हेर्छु
+  hercha: हेर्छ
+  herxa: हेर्छ
+  dekhxu: देख्छु
+  dekhe: देखेँ
+  dekhyo: देख्यो
+  padhxu: पढ्छु
+  padhcha: पढ्छ
+  padhxa: पढ्छ
+  padhna: पढ्न
+  lekheko: लेखेको
+  lekhxu: लेख्छु
+  lekhna: लेख्न
+  sunnu: सुन्नु
+  sunxu: सुन्छु
+  sunna: सुन्न
+  samjhana: सम्झना
+  samjhe: सम्झेँ
+  birse: बिर्सेँ
+  birsiyo: बिर्सियो
+  birsinu: बिर्सिनु
+  aile: अहिले
+  ahile: अहिले
+  ailai: अहिलै
+  ahilei: अहिलै
+  paxi: पछि
+  pachhi: पछि
+  agadi: अगाडि
+  pahila: पहिला
+  paila: पहिला
+  sadhai: सधैँ
+  sadhain: सधैँ
+  kahilekahi: कहिलेकाहीँ
+  kailekai: कहिलेकाहीँ
+  ekchin: एकछिन
+  ekchhin: एकछिन
+  chadai: चाँडै
+  chito: छिटो
+  chitto: छिटो
+  bistarai: बिस्तारै
+  sangai: सँगै
+  sanga: सँग
+  samma: सम्म
+  matrai: मात्रै
+  matra: मात्र
+  feri: फेरि
+  pheri: फेरि
+  jastai: जस्तै
+  jasto: जस्तो
+  testai: त्यस्तै
+  tyastai: त्यस्तै
+  yestai: यस्तै
+  estai: यस्तै
+  esto: यस्तो
+  yesto: यस्तो
+  teso: त्यसो
+  tyaso: त्यसो
+  tesari: त्यसरी
+  yesari: यसरी
+  esari: यसरी
+  tespachi: त्यसपछि
+  tespaxi: त्यसपछि
+  tyaspachi: त्यसपछि
+  ani: अनि
+  tara: तर
+  kinabhane: किनभने
+  kinavane: किनभने
+  natra: नत्र
+  athawa: अथवा
+  athava: अथवा
+  athaba: अथवा
+  sachai: साँच्चै
+  sachchai: साँच्चै
+  sachikai: साँच्चिकै
+  sachikkai: साँच्चिकै
+  thorai: थोरै
+  alikati: अलिकति
+  ali: अलि
+  ramrai: राम्रै
+  ramrari: राम्ररी
+  mitho: मिठो
+  khusi: खुसी
+  khushi: खुसी
+  dukha: दुःख
+  dukhi: दुःखी
+  risayo: रिसायो
+  mayalu: मायालु
+  sathiharu: साथीहरू
+  sathilai: साथीलाई
+  gharma: घरमा
+  gharbata: घरबाट
+  ghartira: घरतिर
+  kaamma: काममा
+  kaam: काम
+  kaamko: कामको
+  paisa: पैसा
+  rupaiya: रुपैयाँ
+  rupiya: रुपैयाँ
+  kharcha: खर्च
+  chahiyo: चाहियो
+  chaiyo: चाहियो
+  chahinchha: चाहिन्छ
+  chahincha: चाहिन्छ
+  chahinna: चाहिन्न
+  chaidaina: चाहिँदैन
+  chahidaina: चाहिँदैन
+  jaruri: जरुरी
+  jaroori: जरुरी
+  samasya: समस्या
+  samadhan: समाधान
+  prashna: प्रश्न
+  prasna: प्रश्न
+  jawaf: जवाफ
+  jawaaf: जवाफ
+  uttar: उत्तर
+  sahi: सही
+  galat: गलत
+  galti: गल्ती
+  maaf: माफ
+  maf: माफ
+  dhanyawad: धन्यवाद
+  dhanyawaad: धन्यवाद
+  dhanyavad: धन्यवाद
+  dhanyavaad: धन्यवाद
+  subharatri: शुभरात्रि
+  shubharatri: शुभरात्रि
+  subhaprabhat: शुभप्रभात
+  shubhaprabhat: शुभप्रभात
+  # Informal conversational spelling variants (manually curated).
+  bho: भो
+  vo: भो
+  vho: भो
+  vayo: भयो
+  vhayo: भयो
+  bhayeko: भएको
+  vayeko: भएको
+  vhayeko: भएको
+  voli: भोलि
+  vholi: भोलि
+  bhane: भने
+  vane: भने
+  vhane: भने
+  biswas: विश्वास
+  biswash: विश्वास
+  bishwas: विश्वास
+  viswas: विश्वास
+  vishwas: विश्वास
+  xaina: छैन
+  hunxa: हुन्छ
+  xu: छु
+  chau: छौ
+  chhau: छौ
+  xau: छौ
+  tmi: तिमी
+  kei: केही
+  thyo: थियो
+  gauxa: गाउँछ
+  janxu: जान्छु
+  garxu: गर्छु
+  garxa: गर्छ
+  vanna: भन्न
+  vhanna: भन्न
+  mero: मेरो
+  meri: मेरी
+  mera: मेरा
+  naam: नाम
+  nam: नाम
+  ho: हो
+  cha: छ
+  chha: छ
+  xa: छ
+  huncha: हुन्छ
+  hunchha: हुन्छ
+  chaina: छैन
+  chhaina: छैन
+  hoina: होइन
+  namaste: नमस्ते
+  namaskar: नमस्कार
+  dhanyabad: धन्यवाद
+  dhanyabaad: धन्यवाद
+  nepal: नेपाल
+  nepali: नेपाली
+  tapai: तपाईं
+  tapaai: तपाईं
+  tapaiko: तपाईंको
+  tapaainko: तपाईंको
+  kasto: कस्तो
+  kastoo: कस्तो
+  thik: ठीक
+  thikai: ठीकै
+  chu: छु
+  chhu: छु
+  timi: तिमी
+  hami: हामी
+  tyo: त्यो
+  kina: किन
+  kasari: कसरी
+  aaja: आज
+  hijo: हिजो
+  bholi: भोलि
+  ghar: घर
+  pani: पानी
+  khana: खाना
+  chiya: चिया
+  sathi: साथी
+  aama: आमा
+  buwa: बुवा
+  hajur: हजुर
+  ramro: राम्रो
+  naramro: नराम्रो
+  thulo: ठूलो
+  sano: सानो
+  dherai: धेरै
+  dui: दुई
+  tin: तीन
+  char: चार
+  panch: पाँच
+  shukriya: शुक्रिया
+  swagat: स्वागत
+  lai: लाई
+  haru: हरू
+  haruko: हरूको
+  prem: प्रेम
+  maya: माया
+  shanti: शान्ति
+  karma: कर्म
+  dharma: धर्म
+  gyan: ज्ञान
+  kitab: किताब
+  desh: देश
+  bhasha: भाषा
+  din: दिन
+  rati: राति
+  bihana: बिहान
+  baje: बजे
+  bhetau: भेटौँ
+  bhetaun: भेटौँ
+  hai: है
+  beluka: बेलुका
+  manche: मान्छे
+  manchhe: मान्छे
+  kehi: केही
+  sabai: सबै
+  jau: जाऊ
+  aau: आऊ
+  deu: देऊ
+  garnu: गर्नु
+  bhayo: भयो
+  thiyo: थियो
+  hola: होला
+  sanchai: सन्चै
+  bida: बिदा
