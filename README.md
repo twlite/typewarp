@@ -73,5 +73,4 @@ See [limitations](docs/LIMITATIONS.md) and [compatibility](docs/COMPATIBILITY.md
 
 Compiler: MIT. Generated fonts are modified Noto fonts under SIL OFL 1.1. The regenerated
 Nepali dictionary and evaluation data use an Aksharantar CC0-1.0 subset. See
-[third-party notices](THIRD_PARTY_NOTICES.md) for attribution and the
-[licensing audit](docs/LICENSING_AUDIT.md) for provenance, history cleanup, and validation results.
+[third-party notices](THIRD_PARTY_NOTICES.md) for attribution.
