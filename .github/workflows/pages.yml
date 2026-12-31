@@ -39,6 +39,9 @@ jobs:
         with:
           node-version: "24"
           cache: pnpm
+      - uses: tukijs/setup-tuki@0.1.0
+        with:
+          tuki-version: '0.1.10'
       - uses: actions/configure-pages@v5
         id: pages
       - name: Compile fonts
@@ -55,7 +58,11 @@ jobs:
       - name: Build playground
         env:
           NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
-        run: pnpm build
+        working-directory: playground
+        run: |
+          tuki node_modules/vite/bin/vite.js build
+          tuki scripts/export-opengraph.mjs
+          tuki scripts/export-font-notices.mjs
       - name: Verify static output
         env:
           SITE_DIR: playground/dist/client${{ steps.pages.outputs.base_path }}
