@@ -55,6 +55,8 @@ jobs:
             done
           done
       - run: pnpm install --frozen-lockfile
+      - name: Check Tuki version
+        run: tuki --version
       - name: Build playground
         env:
           NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
