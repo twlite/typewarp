@@ -69,8 +69,8 @@ export default function App() {
             Transliteration as a font.
           </h1>
           <p className="mt-4 max-w-xl text-base leading-7 text-muted-foreground sm:text-lg">
-            Type Romanized text on the left. The right pane renders it with the
-            selected Typewarp font while the underlying Unicode stays unchanged.
+            Type Romanized text. The output pane renders it with the selected
+            Typewarp font while the underlying Unicode stays unchanged.
           </p>
         </section>
 
@@ -80,7 +80,7 @@ export default function App() {
         >
           <div className="grid grid-cols-1 lg:grid-cols-2">
             <div className="flex min-w-0 flex-col border-b border-border lg:border-r lg:border-b-0">
-              <div className="flex items-center justify-between gap-3 border-b border-foreground/10 px-4 py-2.5">
+              <div className="flex min-h-12 items-center justify-between gap-3 border-b border-foreground/10 px-4 py-2">
                 <label
                   htmlFor="source-text"
                   className="text-xs font-medium tracking-[0.16em] text-muted-foreground uppercase"
@@ -115,7 +115,7 @@ export default function App() {
             </div>
 
             <div className="flex min-w-0 flex-col">
-              <div className="flex flex-wrap items-center gap-x-5 gap-y-2 border-b border-foreground/10 px-4 py-2.5 text-sm">
+              <div className="flex min-h-12 flex-wrap items-center gap-x-5 gap-y-2 border-b border-foreground/10 px-4 py-2 text-sm">
                 <label className="flex items-center gap-2 text-muted-foreground">
                   Language
                   <select
