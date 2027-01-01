@@ -154,6 +154,10 @@ nominal_suffixes:
     sab: सभ
     sabh: सभ
     sabhak: सभक
+    sabhme: सभमे
+    sabhke: सभके
+    sabhken: सभकेँ
+    sabhsan: सभसँ
     ke: के
     me: मे
   productive:
@@ -164,3 +168,9 @@ nominal_suffixes:
     sab: { min_stem_length: 3, stem_ends: ["[bcdfghjklmnpqrstvwxyz]"] }
     sabh: { min_stem_length: 3, stem_ends: ["[bcdfghjklmnpqrstvwxyz]"] }
     sabhak: { min_stem_length: 3, stem_ends: ["[bcdfghjklmnpqrstvwxyz]"] }
+    # The explicit plural sabh can take a case ending on consonant- and
+    # vowel-final stems, including single-letter pronouns such as o.
+    sabhme: { min_stem_length: 1 }
+    sabhke: { min_stem_length: 1 }
+    sabhken: { min_stem_length: 1 }
+    sabhsan: { min_stem_length: 1 }

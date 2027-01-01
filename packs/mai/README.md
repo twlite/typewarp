@@ -14,7 +14,8 @@ and [Unicode's Tirhuta chapter](https://www.unicode.org/versions/Unicode17.0.0/c
   The Bhasha Sangam spelling `ahaanken` uses अहाँकें. The explicit ending
   `ken` gives केँ in forms such as `niyamken` → नियमकेँ.
 - Attached endings cover forms like `gharme` → घरमे, `gharsan` → घरसँ,
-  and `adhikaarsabhak` → अधिकारसभक. Consonant-final rules preserve the
+  and `adhikaarsabhak` → अधिकारसभक. An explicit `sabh` can take a case
+ending, as in `gharsabhme` → घरसभमे. Consonant-final rules preserve the
   noun's final consonant and render the ending as a separate syllable.
 - Nasalization, unwritten vowel length, accented Roman letters, and spellings
   with the Maithili apostrophe require more coverage. Roman spellings such as
@@ -62,11 +63,28 @@ and noun endings.
 
 | Test rows | Baseline exact | Pack exact | Baseline CER | Pack CER |
 | --- | ---: | ---: | ---: | ---: |
-| Publisher test split | 1,499 / 13,099 | 1,628 / 13,099 | 32.51% | 31.15% |
-| No training-word or spelling overlap | 1,375 / 11,941 | 1,491 / 11,941 | 32.25% | 30.89% |
-| Case and plural endings in the no-overlap split | 98 / 1,096 | 182 / 1,096 | 31.14% | 23.49% |
+| Publisher test split | 1,499 / 13,099 | 1,639 / 13,099 | 32.51% | 31.10% |
+| No training-word or spelling overlap | 1,375 / 11,941 | 1,499 / 11,941 | 32.25% | 30.84% |
+| Case and plural endings in the no-overlap split | 98 / 1,096 | 190 / 1,096 | 31.14% | 23.03% |
 
 The ending subset contains pairs whose Roman and Devanagari spellings both
 end in the corresponding pack suffix. The benchmark measures the reference
 engine. HarfBuzz tests compare generated outlines and positions to native
 Devanagari shaping for selected examples.
+
+### Stacked plural and case endings
+
+The four explicit `sabh` + case spellings were chosen from the StoryWeaver
+training split. Against the previous pack, they reduced edit distance for
+210 training pairs and increased it for three. On the no-overlap test split,
+exact matches for pairs expressing these endings went from 7 to 15 out of
+72. Across all 11,941 pairs, 41 improved by edit distance, four were unchanged
+in distance despite a spelling change, and zero got worse.
+
+A separate check used CC0 IndicCorp rows from the
+[Aksharantar Maithili archive](https://huggingface.co/datasets/ai4bharat/Aksharantar/blob/e418c1fc928d9f5393af33268472cf20c1891be8/mai.zip)
+at revision `e418c1fc928d9f5393af33268472cf20c1891be8`. It used
+`mai_valid.json` with the same normalization and removed pairs sharing a Roman
+spelling or native word with the StoryWeaver training split. Three of those
+1,771 pairs improved by edit distance and overall exact matches went from
+450 to 451. The independent corpus had only six pairs with these endings.
