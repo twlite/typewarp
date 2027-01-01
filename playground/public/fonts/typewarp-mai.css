@@ -1,0 +1,13 @@
+@font-face {
+  font-family: "Typewarp Maithili";
+  src:
+    url("./Typewarp-mai.woff2") format("woff2"),
+    url("./Typewarp-mai.woff") format("woff"),
+    url("./Typewarp-mai.ttf") format("truetype");
+  font-display: swap;
+}
+
+.font-typewarp,
+.font-typewarp-mai {
+  font-family: "Typewarp Maithili", sans-serif;
+}

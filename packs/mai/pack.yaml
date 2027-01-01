@@ -1,0 +1,166 @@
+schema: 2
+id: mai
+name: Maithili
+family_name: Typewarp Maithili
+style_name: Regular
+version: "0.1.0"
+
+fonts:
+  base:
+    - fonts/noto/NotoSansDevanagari-Regular.ttf
+    - fonts/noto/NotoSans-Regular.ttf
+  shaping: fonts/noto/NotoSansDevanagari-Regular.ttf
+
+script:
+  strategy: abugida
+  harfbuzz_script: Deva
+  harfbuzz_language: mai
+  virama: "\u094D"
+  generate_clusters: true
+  generate_cluster_vowels: true
+  omit_final_inherent_vowel: true
+
+romanization:
+  case_fold: true
+  word_boundaries: true
+  normalization:
+    # An English-style hard c occurs in informal spellings of loanwords.
+    - { source: c, target: k, right: "[aou]" }
+    # Keep the anusvara with its vowel before sh, as in अंश and वंश.
+    - { source: aan, target: Q, right: sh, word_start: true }
+    - { source: aan, target: Q, left: "[bcdfghjklmnpqrstvwxyz]", right: sh }
+    - { source: an, target: W, right: sh, word_start: true }
+    - { source: an, target: W, left: "[bcdfghjklmnpqrstvwxyz]", right: sh }
+
+# Doubled vowels make length explicit. Use T, Th, D, Dh, N and Sh to
+# distinguish retroflex consonants and ष from t, th, d, dh, n and sh.
+consonants:
+  - { roman: [k, q], value: क }
+  - { roman: [kh], value: ख }
+  - { roman: [g], value: ग }
+  - { roman: [gh], value: घ }
+  - { roman: [ng], value: ङ }
+  - { roman: [ch, c], value: च }
+  - { roman: [chh], value: छ }
+  - { roman: [j, z], value: ज }
+  - { roman: [jh], value: झ }
+  - { roman: [ny], value: ञ }
+  - { roman: [T], value: ट }
+  - { roman: [Th], value: ठ }
+  - { roman: [D], value: ड }
+  - { roman: [Dh], value: ढ }
+  - { roman: [N], value: ण }
+  - { roman: [t], value: त }
+  - { roman: [th], value: थ }
+  - { roman: [d], value: द }
+  - { roman: [dh], value: ध }
+  - { roman: [n], value: न }
+  - { roman: [p], value: प }
+  - { roman: [ph, f], value: फ }
+  - { roman: [b], value: ब }
+  - { roman: [bh], value: भ }
+  - { roman: [m], value: म }
+  - { roman: [y], value: य }
+  - { roman: [r], value: र }
+  - { roman: [l], value: ल }
+  - { roman: [v, w], value: व }
+  - { roman: [sh], value: श }
+  - { roman: [Sh], value: ष }
+  - { roman: [s], value: स }
+  - { roman: [h], value: ह }
+
+vowels:
+  - { roman: [a], independent: अ, dependent: "" }
+  - { roman: [aa], independent: आ, dependent: "ा" }
+  - { roman: [i], independent: इ, dependent: "ि" }
+  - { roman: [ii, ee], independent: ई, dependent: "ी" }
+  - { roman: [u], independent: उ, dependent: "ु" }
+  - { roman: [uu, oo], independent: ऊ, dependent: "ू" }
+  - { roman: [e], independent: ए, dependent: "े" }
+  - { roman: [ai], independent: ऐ, dependent: "ै" }
+  - { roman: [o], independent: ओ, dependent: "ो" }
+  - { roman: [au], independent: औ, dependent: "ौ" }
+  - { roman: [Q], independent: "आं", dependent: "ां" }
+  - { roman: [W], independent: "अं", dependent: "ं" }
+
+clusters:
+  - { roman: [ksh, x], value: क्ष }
+  - { roman: [tr], value: त्र }
+  - { roman: [jn, gy], value: ज्ञ }
+  - { roman: [shr], value: श्र }
+
+digits:
+  "0": "०"
+  "1": "१"
+  "2": "२"
+  "3": "३"
+  "4": "४"
+  "5": "५"
+  "6": "६"
+  "7": "७"
+  "8": "८"
+  "9": "९"
+
+punctuation:
+  ".":
+    value: "।"
+    preserve_inside_tokens: true
+
+# Everyday spellings attested in Bhasha Sangam and the Maithili references
+# listed in README.md. Some Latin forms can also spell another word.
+dictionary_sources:
+  - dictionary.storyweaver.yaml
+
+dictionary:
+  aahan: अहाँ
+  ahaan: अहाँ
+  ahaanken: अहाँकें
+  chhi: छी
+  ki: की
+  ken: केँ
+  san: सँ
+  sab: सभ
+  hamra: हमरा
+  hunkar: हुनकर
+  hunka: हुनका
+  okra: ओकरा
+  maithili: मैथिली
+  mithila: मिथिला
+  nepal: नेपाल
+  janakpur: जनकपुर
+  gaam: गाम
+  gam: गाम
+  maachh: माछ
+
+# Keep attested whole-word spellings above. Elsewhere, attach a case or
+# plural ending to a known stem or a consonant-final phonetic stem.
+nominal_suffixes:
+  stems:
+    aahan: अहाँ
+    ahaan: अहाँ
+    ahaa: अहाँ
+    ghar: घर
+    gaam: गाम
+    gam: गाम
+    nenaa: नेना
+    nena: नेना
+    gaach: गाछ
+    gach: गाछ
+    maachh: माछ
+    dudh: दूध
+  suffixes:
+    ken: केँ
+    san: सँ
+    sab: सभ
+    sabh: सभ
+    sabhak: सभक
+    ke: के
+    me: मे
+  productive:
+    me: { min_stem_length: 4, stem_ends: ["[bcdfghjklmnpqrstvwxyz]"] }
+    ke: { min_stem_length: 4, stem_ends: ["[bcdfghjklmnpqrstvwxyz]"] }
+    ken: { min_stem_length: 4, stem_ends: ["[bcdfghjklmnpqrstvwxyz]"] }
+    san: { min_stem_length: 4, stem_ends: ["[bcdfghjklmnpqrstvwxyz]"] }
+    sab: { min_stem_length: 3, stem_ends: ["[bcdfghjklmnpqrstvwxyz]"] }
+    sabh: { min_stem_length: 3, stem_ends: ["[bcdfghjklmnpqrstvwxyz]"] }
+    sabhak: { min_stem_length: 3, stem_ends: ["[bcdfghjklmnpqrstvwxyz]"] }

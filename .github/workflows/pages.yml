@@ -48,7 +48,7 @@ jobs:
         run: |
           python -m pip install -e .
           mkdir -p playground/public/fonts
-          for pack in ne ja ko; do
+          for pack in ne mai ja ko; do
             python -m typewarp compile "packs/$pack" -o "dist/$pack"
             for ext in ttf woff woff2; do
               cp "dist/$pack/Typewarp-$pack.$ext" playground/public/fonts/
@@ -72,6 +72,7 @@ jobs:
           test -f "$SITE_DIR/index.html"
           test -f "$SITE_DIR/use/index.html"
           test -f "$SITE_DIR/fonts/Typewarp-ne.woff2"
+          test -f "$SITE_DIR/fonts/Typewarp-mai.woff2"
           test -f "$SITE_DIR/favicon.svg"
           test -f "$SITE_DIR/opengraph-image.png"
           test -f "$SITE_DIR/fonts/OFL.txt"

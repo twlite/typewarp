@@ -7,6 +7,7 @@ The root `LICENSE` does not relicense external data, fonts, or copied third-part
 | --- | --- |
 | Original compiler, tooling, tests, and authored pack rules | MIT, except identified external material |
 | Current Nepali generated dictionary and evaluation pairs | Aksharantar IndicCorp subset, CC0-1.0 |
+| Selected Maithili training pairs | StoryWeaver and AI4Bharat Maithili Xlit, CC BY 4.0 |
 | Noto inputs and generated Typewarp fonts | SIL Open Font License 1.1 |
 | Geist web font | SIL Open Font License 1.1 |
 | Copied shadcn/ui components | MIT, copyright 2023 shadcn |
@@ -75,6 +76,17 @@ phonetic comparison, frequency ranking, truncation, and evaluation deduplication
 `data/ne/provenance.json` records upstream row IDs. The CC0 text is in `data/licenses/CC0-1.0.txt`.
 AI4Bharat's grant covers its packaging and disclaims ownership of underlying text.
 Original-text rights were not independently established. No NepType data or code was imported.
+
+## Maithili data
+
+StoryWeaver and AI4Bharat license the [Maithili Xlit transliteration dataset][maithili-xlit]
+under [CC BY 4.0][ccby]. Typewarp embeds 17 selected spellings from the DATA release's
+`MaiEn_ann1_train.json` in the Maithili font. The selection keeps one target per Roman
+spelling and preserves each selected pair's text. The full source and checksum are in
+[`packs/mai/README.md`](packs/mai/README.md).
+
+[maithili-xlit]: https://github.com/AI4Bharat/IndicNLP-Transliteration/blob/master/docs/resources.md#dataset
+[ccby]: https://creativecommons.org/licenses/by/4.0/
 
 ## shadcn/ui components
 

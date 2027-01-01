@@ -13,6 +13,7 @@ Typewarp compiles Romanized text into OpenType substitution rules. Type in Latin
 | Pack | Input | Rendered text |
 | --- | --- | --- |
 | Nepali | `bholi bihana` | भोलि बिहान |
+| Maithili (experimental) | `Ham neek chhi.` | हम नीक छी। |
 | Japanese | `konnichiwa` | こんにちは |
 | Korean | `annyeonghaseyo` | 안녕하세요 |
 
@@ -28,7 +29,7 @@ python -m typewarp list
 python -m typewarp compile packs/ne -o dist/ne
 ```
 
-Replace `ne` with `ja` or `ko` for the other packs. The compiler writes TTF, WOFF, WOFF2 and the generated OpenType feature source.
+Replace `ne` with `mai`, `ja`, or `ko` for the other packs. The compiler writes TTF, WOFF, WOFF2 and the generated OpenType feature source.
 
 ## How it works
 
@@ -43,7 +44,7 @@ python -m typewarp bench packs/ne -o dist/ne
 python -m typewarp eval packs/ne data/ne/eval.tsv
 ```
 
-The benchmark reports compilation time, glyph and lookup counts, font sizes and shaping throughput. The evaluation command reports held-out exact match, unseen-word accuracy, CER and WER for the reference engine. CI publishes benchmark reports for all three packs. These are engineering measurements, not linguistic accuracy scores.
+The benchmark reports compilation time, glyph and lookup counts, font sizes and shaping throughput. The evaluation command reports held-out exact match, unseen-word accuracy, CER and WER for the reference engine. CI publishes benchmark reports for all four packs. These are engineering measurements, not linguistic accuracy scores.
 
 For offline rule discovery from licensed training pairs:
 
@@ -57,7 +58,7 @@ To run the website locally, follow the [playground instructions](playground/READ
 
 ## Limitations
 
-Typewarp is experimental. It does not convert the stored Unicode text, and screen readers and search tools still see the Romanized source. Informal spellings can be ambiguous. Japanese currently targets Hiragana, not Kanji. Korean and Nepali use dictionary corrections for common ambiguous spellings.
+Typewarp is experimental. It does not convert the stored Unicode text, and screen readers and search tools still see the Romanized source. Informal spellings can be ambiguous. Japanese currently targets Hiragana, not Kanji. Korean, Maithili, and Nepali use dictionary corrections for common ambiguous spellings.
 
 See [limitations](docs/LIMITATIONS.md) and [compatibility](docs/COMPATIBILITY.md) before using the fonts in production.
 
@@ -72,5 +73,6 @@ See [limitations](docs/LIMITATIONS.md) and [compatibility](docs/COMPATIBILITY.md
 ## License
 
 Compiler: MIT. Generated fonts are modified Noto fonts under SIL OFL 1.1. The regenerated
-Nepali dictionary and evaluation data use an Aksharantar CC0-1.0 subset. See
+Nepali dictionary and evaluation data use an Aksharantar CC0-1.0 subset. The Maithili
+pack also uses selected StoryWeaver and AI4Bharat training pairs under CC BY 4.0. See
 [third-party notices](THIRD_PARTY_NOTICES.md) for attribution.
