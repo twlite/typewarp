@@ -126,6 +126,23 @@ def _flatten_native(shaper: Shaper, text: str) -> list[tuple[str, int, int]]:
     return [(glyph.name, glyph.x_origin, glyph.y_offset) for glyph in run.glyphs]
 
 
+@pytest.mark.parametrize(
+    ("source", "expected"),
+    [
+        ("bhairavprati", "भैरवप्रति"),
+        ("bhashaprati", "भाषाप्रति"),
+        ("agrajsahit", "अग्रजसहित"),
+        ("bhaktapursthit", "भक्तपुरस्थित"),
+        ("pustakdwara", "पुस्तकद्वारा"),
+    ],
+)
+def test_compound_endings_keep_the_stem_boundary(compiled_font, pack, engine, source, expected):
+    assert engine.transliterate_word(source) == expected
+    assert _flatten_generated(TTFont(compiled_font), Shaper(compiled_font), source) == _flatten_native(
+        Shaper(pack.shaping_font), expected
+    )
+
+
 @pytest.mark.parametrize("source", DIFFERENTIAL_WORDS)
 def test_generated_glyphs_match_native_harfbuzz_composition(
     compiled_font, pack, engine, source

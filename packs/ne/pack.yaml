@@ -207,6 +207,11 @@ nominal_suffixes:
     harusangai: हरूसँगै
     harutira: हरूतिर
     harusamma: हरूसम्म
+    # Attached words and postpositions retain a syllable boundary at the stem.
+    prati: प्रति
+    sahit: सहित
+    sthit: स्थित
+    dwara: द्वारा
   # Productive endings attach to undeclared stems after length and stem-shape
   # checks. Known stems above still use their curated native spelling.
   productive:
@@ -233,6 +238,10 @@ nominal_suffixes:
     harusangai: { min_stem_length: 3 }
     harutira: { min_stem_length: 3 }
     harusamma: { min_stem_length: 3 }
+    prati: { min_stem_length: 3 }
+    sahit: { min_stem_length: 3 }
+    sthit: { min_stem_length: 3 }
+    dwara: { min_stem_length: 3 }
 
 dictionary:
   # Here n marks vowel nasalization (आँ), rather than the consonant न्.
