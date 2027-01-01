@@ -17,6 +17,10 @@ def _glyph_names(shaper, text: str) -> list[str]:
         ("jharulai", "झरुलै"),
         ("alai", "अलै"),
         ("glai", "ग्लै"),
+        ("hitkari", "हितकारी"),
+        ("samaajwadi", "समाजवादी"),
+        ("prayogshil", "प्रयोगशील"),
+        ("dhwanikaran", "ध्वनिकरण"),
     ],
 )
 def test_productive_suffix_safety_and_restoration(engine, shaper, source, expected):

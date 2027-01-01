@@ -184,6 +184,11 @@ nominal_suffixes:
     samasya: समस्या
     samjhana: सम्झना
   suffixes:
+    # Productive derivations retain their written vowel or retroflex spelling.
+    kari: कारी
+    wadi: वादी
+    shil: शील
+    karan: करण
     lai: लाई
     ma: मा
     bata: बाट
@@ -210,6 +215,10 @@ nominal_suffixes:
   # Productive endings attach to undeclared stems after length and stem-shape
   # checks. Known stems above still use their curated native spelling.
   productive:
+    kari: { min_stem_length: 3 }
+    wadi: { min_stem_length: 3 }
+    shil: { min_stem_length: 3 }
+    karan: { min_stem_length: 3, stem_ends: ["[ie]"] }
     lai: { min_stem_length: 3 }
     le: { min_stem_length: 3 }
     ma: { min_stem_length: 3 }

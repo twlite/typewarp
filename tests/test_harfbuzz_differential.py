@@ -21,6 +21,11 @@ DIFFERENTIAL_WORDS = [
     "tulsiko",
     "girilai",
     "mandaliko",
+    # Productive derivations preserve vowels and retroflex consonants.
+    "hitkari",
+    "samaajwadi",
+    "prayogshil",
+    "dhwanikaran",
     # Dictionary precedence and legacy spellings.
     "aansu",
     "sathiharu",
