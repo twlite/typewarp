@@ -71,8 +71,9 @@ and noun endings.
 | Original case/plural spellings in the no-overlap split | 98 / 1,096 | 197 / 1,096 | 31.14% | 22.76% |
 
 The ending subset contains pairs whose Roman and Devanagari spellings both
-end in a corresponding suffix from the initial Maithili benchmark. The benchmark measures the reference
-engine. HarfBuzz tests compare generated outlines and positions to native
+end in a corresponding suffix from the initial Maithili benchmark. The
+benchmark measures the reference engine. HarfBuzz compares generated outlines and
+positions to native
 Devanagari shaping for selected examples.
 
 ### Stacked plural and case endings
