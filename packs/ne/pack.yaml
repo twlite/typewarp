@@ -112,6 +112,15 @@ clusters:
   - { roman: [shr], value: श्र }
   - { roman: [str], value: स्त्र }
   - { roman: [dyn], value: द्य }
+  # Pre-shape common conjuncts as units so another consonant can join them.
+  - { roman: [dr], value: द्र }
+  - { roman: [kr], value: क्र }
+  - { roman: [pr], value: प्र }
+  - { roman: [sth], value: स्थ }
+  - { roman: [dv, dw], value: द्व }
+  - { roman: [thy], value: थ्य }
+  - { roman: [ty], value: त्य }
+  - { roman: [ry], value: र्य }
 
 signs: []
 
