@@ -16,7 +16,7 @@ jobs:
       - run: python -m pytest
       - run: |
           mkdir -p release
-          for pack in ne ja ko; do
+          for pack in ne mai ja ko; do
             python -m typewarp compile "packs/$pack" -o "dist/$pack"
             cp "dist/$pack/"*.ttf "dist/$pack/"*.woff "dist/$pack/"*.woff2 release/
           done

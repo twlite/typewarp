@@ -27,6 +27,15 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "Typewarp Maithili";
+  src:
+    url("./fonts/Typewarp-mai.woff2") format("woff2"),
+    url("./fonts/Typewarp-mai.woff") format("woff"),
+    url("./fonts/Typewarp-mai.ttf") format("truetype");
+  font-display: swap;
+}
+
 :root {
   --font-typewarp: "Typewarp Nepali", sans-serif;
 }
@@ -45,4 +54,8 @@
 
 .font-typewarp-ko {
   font-family: "Typewarp Korean", sans-serif;
+}
+
+.font-typewarp-mai {
+  font-family: "Typewarp Maithili", sans-serif;
 }

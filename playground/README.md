@@ -7,10 +7,12 @@ From the repository root:
 ```bash
 pnpm install
 python -m typewarp compile packs/ne -o dist/ne
+python -m typewarp compile packs/mai -o dist/mai
 python -m typewarp compile packs/ja -o dist/ja
 python -m typewarp compile packs/ko -o dist/ko
 mkdir -p playground/public/fonts
 cp dist/ne/Typewarp-ne.woff2 dist/ne/Typewarp-ne.woff dist/ne/Typewarp-ne.ttf playground/public/fonts/
+cp dist/mai/Typewarp-mai.woff2 dist/mai/Typewarp-mai.woff dist/mai/Typewarp-mai.ttf playground/public/fonts/
 cp dist/ja/Typewarp-ja.woff2 dist/ja/Typewarp-ja.woff dist/ja/Typewarp-ja.ttf playground/public/fonts/
 cp dist/ko/Typewarp-ko.woff2 dist/ko/Typewarp-ko.woff dist/ko/Typewarp-ko.ttf playground/public/fonts/
 pnpm dev
@@ -43,4 +45,4 @@ The header **Use font** link opens `/use`. That page shows the unified CSS `@imp
 4. Render the canvas example to a PNG in `playground/public/` and set `canvasPreview`.
 5. Append the pack to `LANGUAGE_PACKS` in `src/packs.ts`.
 
-The language dropdown, hero mappings, Use font page, CSS output, and canvas examples all read from that registry. Nepali, Japanese, and Korean are registered packs; none of them is the identity of the playground.
+The language dropdown, hero mappings, Use font page, CSS output, and canvas examples all read from that registry. Nepali, Maithili, Japanese, and Korean are registered packs.
