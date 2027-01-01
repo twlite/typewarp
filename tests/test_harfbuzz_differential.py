@@ -141,3 +141,40 @@ def test_generated_glyphs_match_native_harfbuzz_composition(
     assert _flatten_generated(font, generated_shaper, source) == _flatten_native(
         Shaper(pack.shaping_font), expected
     )
+
+
+@pytest.mark.parametrize(
+    ("source", "expected"),
+    [
+        ("biswas", "विश्वास"),
+        ("biswash", "विश्वास"),
+        ("biswasko", "विश्वासको"),
+        ("biswashma", "विश्वासमा"),
+        ("BISWASHLAI", "विश्वासलाई"),
+        ("bishwasle", "विश्वासले"),
+        ("viswasbata", "विश्वासबाट"),
+        ("vishwasko", "विश्वासको"),
+        ("aansule", "आँसुले"),
+        ("aansuma", "आँसुमा"),
+        ("aansuharulai", "आँसुहरूलाई"),
+        ("bhashako", "भाषाको"),
+        ("vhashaharuma", "भाषाहरूमा"),
+        ("khusile", "खुसीले"),
+        ("khushima", "खुसीमा"),
+        ("nepaliko", "नेपालीको"),
+        ("nepaliharule", "नेपालीहरूले"),
+        ("paisako", "पैसाको"),
+        ("samasyalai", "समस्यालाई"),
+        ("samjhanama", "सम्झनामा"),
+        ("sathiharu", "साथीहरू"),
+        ("kalamlai", "कलमलाई"),
+    ],
+)
+def test_nominal_attachments_preserve_known_noun_spelling(
+    compiled_font, pack, engine, source, expected
+):
+    font = TTFont(compiled_font)
+    assert _flatten_generated(font, Shaper(compiled_font), source) == _flatten_native(
+        Shaper(pack.shaping_font), expected
+    )
+    assert engine.transliterate_word(source) == expected

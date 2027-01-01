@@ -168,6 +168,21 @@ nominal_suffixes:
     sahar: सहर
     kotha: कोठा
     office: अफिस
+    # Keep the curated spelling of these nouns when an ending is attached.
+    aansu: आँसु
+    bhasha: भाषा
+    vhasha: भाषा
+    biswas: विश्वास
+    biswash: विश्वास
+    bishwas: विश्वास
+    viswas: विश्वास
+    vishwas: विश्वास
+    khusi: खुसी
+    khushi: खुसी
+    nepali: नेपाली
+    paisa: पैसा
+    samasya: समस्या
+    samjhana: सम्झना
   suffixes:
     lai: लाई
     ma: मा
