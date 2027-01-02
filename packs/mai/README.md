@@ -15,8 +15,11 @@ and [Unicode's Tirhuta chapter](https://www.unicode.org/versions/Unicode17.0.0/c
   `ken` gives केँ in forms such as `niyamken` → नियमकेँ.
 - Attached endings cover forms like `gharme` → घरमे, `gharsan` → घरसँ,
   and `adhikaarsabhak` → अधिकारसभक. An explicit `sabh` can take a case
-ending, as in `gharsabhme` → घरसभमे. Consonant-final rules preserve the
+  ending, as in `gharsabhme` → घरसभमे. Consonant-final rules preserve the
   noun's final consonant and render the ending as a separate syllable.
+- Casual vowel spellings are accepted in forms like `abhinaetaa` → अभिनेता
+  and `choukee` → चौकी. The case aliases `mae` and `kae` also work
+  after a noun or `sabh`, as in `gharmae` → घरमे.
 - Nasalization, unwritten vowel length, accented Roman letters, and spellings
   with the Maithili apostrophe require more coverage. Roman spellings such as
   `ki` can be ambiguous. This pack prefers the question word की.
@@ -63,13 +66,14 @@ and noun endings.
 
 | Test rows | Baseline exact | Pack exact | Baseline CER | Pack CER |
 | --- | ---: | ---: | ---: | ---: |
-| Publisher test split | 1,499 / 13,099 | 1,639 / 13,099 | 32.51% | 31.10% |
-| No training-word or spelling overlap | 1,375 / 11,941 | 1,499 / 11,941 | 32.25% | 30.84% |
-| Case and plural endings in the no-overlap split | 98 / 1,096 | 190 / 1,096 | 31.14% | 23.03% |
+| Publisher test split | 1,499 / 13,099 | 1,809 / 13,099 | 32.51% | 29.99% |
+| No training-word or spelling overlap | 1,375 / 11,941 | 1,664 / 11,941 | 32.25% | 29.67% |
+| Original case/plural spellings in the no-overlap split | 98 / 1,096 | 197 / 1,096 | 31.14% | 22.76% |
 
 The ending subset contains pairs whose Roman and Devanagari spellings both
-end in the corresponding pack suffix. The benchmark measures the reference
-engine. HarfBuzz tests compare generated outlines and positions to native
+end in a corresponding suffix from the initial Maithili benchmark. The
+benchmark measures the reference engine. HarfBuzz compares generated outlines and
+positions to native
 Devanagari shaping for selected examples.
 
 ### Stacked plural and case endings

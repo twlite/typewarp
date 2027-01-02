@@ -26,6 +26,12 @@ romanization:
   normalization:
     # An English-style hard c occurs in informal spellings of loanwords.
     - { source: c, target: k, right: "[aou]" }
+    # Casual ae often writes the dependent e (े). Preserve initial ae
+    # and the separate ee vowel in sequences such as jaee (जई).
+    - { source: ae, target: e, left: "[bcdfghjklmnpqrstvwxyzTDN]", right: "[abcdfghijklmnopqrstuvwxyzTDN]" }
+    - { source: ae, target: e, left: "[bcdfghjklmnpqrstvwxyzTDN]", word_end: true }
+    # The diphthong au (ौ) is also written ou in casual Roman spelling.
+    - { source: ou, target: au }
     # Keep the anusvara with its vowel before sh, as in अंश and वंश.
     - { source: aan, target: Q, right: sh, word_start: true }
     - { source: aan, target: Q, left: "[bcdfghjklmnpqrstvwxyz]", right: sh }
@@ -169,6 +175,11 @@ nominal_suffixes:
     sabhsan: सभसँ
     ke: के
     me: मे
+    # Match these before phonetic assembly so the case attaches to a noun.
+    kae: के
+    mae: मे
+    sabhkae: सभके
+    sabhmae: सभमे
   productive:
     me: { min_stem_length: 4, stem_ends: ["[bcdfghjklmnpqrstvwxyz]"] }
     ke: { min_stem_length: 4, stem_ends: ["[bcdfghjklmnpqrstvwxyz]"] }
@@ -183,3 +194,7 @@ nominal_suffixes:
     sabhke: { min_stem_length: 1 }
     sabhken: { min_stem_length: 1 }
     sabhsan: { min_stem_length: 1 }
+    kae: { min_stem_length: 4, stem_ends: ["[bcdfghjklmnpqrstvwxyz]"] }
+    mae: { min_stem_length: 4, stem_ends: ["[bcdfghjklmnpqrstvwxyz]"] }
+    sabhkae: { min_stem_length: 1 }
+    sabhmae: { min_stem_length: 1 }
