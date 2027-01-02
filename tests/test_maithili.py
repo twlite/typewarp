@@ -59,6 +59,10 @@ def font_runs(maithili_font):
         ("cuberak", "कुबेरक"),
         ("aayuqtak", "आयुक्तक"),
         ("daxin", "दक्षिन"),
+        ("chandra", "चन्द्र"),
+        ("swaasthya", "स्वास्थ्य"),
+        ("antardwandwa", "अन्तर्द्वन्द्व"),
+        ("sampradaaya", "सम्प्रदाय"),
         ("3.14", "३.१४"),
     ],
 )

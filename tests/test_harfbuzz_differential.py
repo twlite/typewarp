@@ -168,9 +168,16 @@ def test_generated_glyphs_match_native_harfbuzz_composition(
         ("samjhanama", "सम्झनामा"),
         ("sathiharu", "साथीहरू"),
         ("kalamlai", "कलमलाई"),
+        # Consonants stack before/after a pre-shaped conjunct.
+        ("chandra", "चन्द्र"),
+        ("swaasthya", "स्वास्थ्य"),
+        ("antardwandwa", "अन्तर्द्वन्द्व"),
+        ("sampradaaya", "सम्प्रदाय"),
+        ("hunthyo", "हुन्थ्यो"),
+        ("skhalan", "स्खलन"),
     ],
 )
-def test_nominal_attachments_preserve_known_noun_spelling(
+def test_generated_glyphs_match_expected_spelling(
     compiled_font, pack, engine, source, expected
 ):
     font = TTFont(compiled_font)
