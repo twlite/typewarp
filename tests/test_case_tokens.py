@@ -226,9 +226,12 @@ def test_embedded_case_tokens(engine, shaper, source, expected):
 
 def test_case_tokens_combine_with_every_nominal_suffix(engine, shaper, pack):
     for token, base in TOKEN_CONSONANTS:
-        stem = "le" + token
-        stem_text = "ले" + base
+        stems = [("le" + token, "ले" + base), ("le" + token + "i", "ले" + base + "ि")]
         for suffix, ending in pack.nominal_endings.items():
+            constraint = pack.productive_endings[suffix]
+            valid_stem = next((pair for pair in stems if constraint.matches(pair[0])), None)
+            assert valid_stem is not None, suffix
+            stem, stem_text = valid_stem
             source = stem + suffix
             expected = stem_text + ending
             assert engine.transliterate_word(source) == expected, source
