@@ -26,6 +26,13 @@ romanization:
     # Productive anusvara before श, घ, and ग + vowel. Replacing vowel + n
     # with a vowel-with-anusvara alias lets compile-time shaping position
     # the mark on the preceding syllable instead of leaving it standalone.
+    # Informal an can spell anusvara before y/l (संयुक्त, संलग्न).
+    # Before r/s, prefer it in the common san- prefix (संरक्षक, संसद).
+    - { source: an, target: Q, left: "[bcdfghjklmnpqrstvwxyz]", right: "[yl]" }
+    - { source: an, target: Q, right: "[yl]", word_start: true }
+    - { source: an, target: Q, left: s, right: "[rs]" }
+    # sinh is a common spelling of सिंह alongside singh.
+    - { source: in, target: W, left: s, right: h }
     - { source: an, target: Q, left: "[bcdfghjklmnpqrstvwxyz]", right: sh }
     - { source: an, target: Q, left: "[bcdfghjklmnpqrstvwxyz]", right: gh }
     - { source: an, target: Q, left: "[bcdfghjklmnpqrstvwxyz]", right: "g[aeiou]" }
